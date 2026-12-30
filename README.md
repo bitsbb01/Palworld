@@ -1,6 +1,6 @@
 # Bitsbb01 Workshop for Palworld
 
-An AI-assisted, independently developed gameplay, building and cosmetic mod suite for **Palworld on Steam / Windows**. Originally started as equipment skins; now a single Workshop hub for Pal customization, building, progression, expeditions and equipment.
+An independently developed gameplay, building and cosmetic mod suite for **Palworld on Steam / Windows**. Originally started as equipment skins; now a single Workshop hub for Pal customization, building, progression, expeditions and equipment.
 
 **Current development: v0.7.25 · Phase 2 — Base & Building.** Tested against the Steam development target v1.1.0.106683 with UE4SS and PalSchema. Development previews are not final releases.
 
