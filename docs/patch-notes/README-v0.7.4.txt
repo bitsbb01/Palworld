@@ -25,6 +25,7 @@ INSTALL / TEST
    switch to Original. If there is a crash, restore the previous Workshop files
    from your backup and send UE4SS.log. Useful log entries contain BUILDING,
    OVERLAY VERIFIED, ORIGINAL RENDER RESTORED, and ABORT.
+8. Testing new Pal models to see if can add new Pals, test 1 & 2 failed.
 
 WHAT'S INCLUDED
 - 20 stone and 16 metal supplied replacement meshes, converted from UEModel.
