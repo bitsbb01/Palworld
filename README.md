@@ -10,6 +10,8 @@ An independently developed gameplay, building and cosmetic mod suite for **Palwo
 
 Each download is an incremental update for an appropriate previously working Workshop installation. Check the included README for prerequisites. Test one patch at a time on a backup world.
 
+Once it is complete, i will post to nexus, i'm currently awaiting a reply about new pals, as having issues with the rigging.. 
+
 | Version | Update | Download |
 |---|---|---|
 | **0.7.25** | Stock coal and quartz; retain Paldium, iron and sulfur overlays | [ZIP](downloads/Bitsbb01Workshop-v0.7.25-Stock-Coal-and-Quartz.zip) |
