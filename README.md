@@ -27,7 +27,7 @@ Once it is complete, i will post to nexus, i'm currently awaiting a reply about 
 | 0.7.12 | Live settings and building recovery | [ZIP](downloads/Bitsbb01Workshop-v0.7.12-Live-Settings-Building-Recovery.zip) |
 | 0.7.11 | Native world-owned settings | [ZIP](downloads/Bitsbb01Workshop-v0.7.11-Native-World-Settings-Fix.zip) |
 
-[Download checksums](downloads/SHA256SUMS.txt) · [Detailed patch notes](docs/patch-notes/) · [Feature and validation matrix](docs/FEATURES.md) · [Elementals and cosmetics](docs/ELEMENTALS-AND-SKINS.md) · [Roadmap](docs/ROADMAP.md) · [Installation and rollback](docs/INSTALL.md)
+[Download checksums](downloads/SHA256SUMS.txt) · [Full changelog — from the beginning](CHANGELOG.md) · [Detailed patch notes](docs/patch-notes/README.md) · [Feature and validation matrix](docs/FEATURES.md) · [Elementals and cosmetics](docs/ELEMENTALS-AND-SKINS.md) · [Roadmap](docs/ROADMAP.md) · [Installation and rollback](docs/INSTALL.md)
 
 ## F6 Blueprint Builder — 30 original plans
 
