@@ -1,0 +1,11 @@
+fa7ab47e942058f5e105a76a80c327a2ff2de753e9a2777cbf4c13086108d4c4  Bitsbb01Workshop-v0.7.11-Native-World-Settings-Fix.zip
+be7994fecfece47ba7dc56a61973a020124dcda77ef75be65c09e9ddb4cc360c  Bitsbb01Workshop-v0.7.12-Live-Settings-Building-Recovery.zip
+71c3ddb438ca6bcefb8b8a889a0520a064854df4913bc48952e1982cb7f0b70a  Bitsbb01Workshop-v0.7.13-Automatic-Doors-Default-ON.zip
+5cad7452ae1861a4fb922f07c06c3fe5902b4bcea0121e70b86724e930001764  Bitsbb01Workshop-v0.7.14-Fast-Doors-Paldium-Mine.zip
+e571c30aac28f3da77ebc768a04dd38b3659243b27ee5ba6072813112842bc0f  Bitsbb01Workshop-v0.7.15-Paldium-Mining-Sites.zip
+cb4c9eed85021ebe5e4a38285098dc9c82df0469ebc4af4e817575f07c80a436  Bitsbb01Workshop-v0.7.20-Expedition-Loop-Preview.zip
+a80c6b569faf0f0b241d1031c5e6c2e40284cad2b05c84aba6c25eca06ec5ee8  Bitsbb01Workshop-v0.7.22-Wild-Ore-Geology-Fix.zip
+0cb2a05135ad59b58fbd871431a4d29612f8c1793e5e5678b04d11b50ed23fea  Bitsbb01Workshop-v0.7.23-Saved-Building-Styles.zip
+7ca32f6cfc18dfe063ec8123269fa692b7447bfa24e78422356f494cab010fe8  Bitsbb01Workshop-v0.7.24-Expanded-F6-Builder.zip
+7011a70404674e7fe614fdca2ce9050040358b6ecdff7ee7d5d1f892e9b6090b  Bitsbb01Workshop-v0.7.24-F6-Builder-30-Layouts.zip
+a0197a6041343844708689a98f018c43a33bef049af037dc5e63f391c647b9ae  Bitsbb01Workshop-v0.7.25-Stock-Coal-and-Quartz.zip

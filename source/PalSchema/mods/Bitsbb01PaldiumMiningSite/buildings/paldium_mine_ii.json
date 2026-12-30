@@ -1,0 +1,66 @@
+{
+  "BB01_PaldiumMiningSiteII": {
+    "Name": "Paldium Mining Site II",
+    "Description": "A larger excavation site for producing Paldium Fragments more efficiently. Mining Pals extract the crystals.",
+    "BlueprintClassName": "BP_BuildObject_CopperPit_2",
+    "BlueprintClassSoft": "/Game/Pal/Blueprint/MapObject/BuildObject/BP_BuildObject_CopperPit_2.BP_BuildObject_CopperPit_2_C",
+    "IconTexture": "$resource/Bitsbb01PaldiumMiningSite/paldium_mine_ii",
+    "Hp": 10000,
+    "Hp_PVP": 10000,
+    "Defense": 4,
+    "Defense_PVP": 12,
+    "MaterialType": "Stone",
+    "MaterialSubType": "Stone",
+    "bBelongToBaseCamp": true,
+    "bShowHPGauge": true,
+    "DeteriorationDamage": 0.2,
+    "BuildingData": {
+      "TypeA": "Product",
+      "TypeB": "Prod_Resource",
+      "TypeUIDisplay": "Deforest_Mining",
+      "Rank": 1,
+      "RequiredBuildWorkAmount": 10000.0,
+      "Material1_Id": "Stone",
+      "Material1_Count": 100,
+      "Material2_Id": "CopperIngot",
+      "Material2_Count": 50,
+      "Material3_Id": "Pal_crystal_S",
+      "Material3_Count": 40,
+      "bIsInstallOnlyOnBase": false,
+      "bIsInstallOnlyInDoor": false,
+      "bIsInstallOnlyHubAround": false,
+      "BuildExpRate": 3.64,
+      "Material4_Id": "PalCrystal_Ex",
+      "Material4_Count": 10
+    },
+    "Assignments": [
+      {
+        "WorkSuitability": "Mining",
+        "WorkSuitabilityRank": 1,
+        "bPlayerWorkable": true,
+        "bBaseCampWorkerWorkable": true,
+        "WorkType": "ProductResource_Mining_OnFacility",
+        "WorkActionType": "Mining",
+        "WorkerMaxNum": 3,
+        "AffectSanityValue": -0.15,
+        "AffectFullStomachValue": 1.0
+      }
+    ],
+    "ItemProductData": {
+      "Product_Id": "Pal_crystal_S",
+      "RequiredWorkAmount": 1000.0,
+      "AutoWorkAmountBySec": 0.0
+    },
+    "Technology": {
+      "UnlockBuildObjects": [
+        "BB01_PaldiumMiningSiteII"
+      ],
+      "IconName": "BB01_PaldiumMiningSiteII",
+      "IsBossTechnology": false,
+      "Name": "Paldium Mining Site II",
+      "Description": "Unlocks a larger Paldium mining site with reduced work required per fragment.",
+      "LevelCap": 39,
+      "Cost": 3
+    }
+  }
+}

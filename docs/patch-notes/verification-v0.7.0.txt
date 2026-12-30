@@ -1,0 +1,23 @@
+Bitsbb01 Workshop v0.7.0 — offline verification
+67 Lua source files compiled using Lua 5.4.
+PASS: fixed radius 1-5x, no compounding, new camps, persistence, restoration, network guard, rejected engine range
+PASS delayed appearance, close retry, unknown warning exclusion, saved OFF
+PASS fresh default ON; persisted OFF and ON; 
+PASS mapped summon press/hold/release, native notify, restore, active-Pal vanilla recall, disable and saved OFF; no extra hotkey
+PASS: two-slot finish, source-tier capture, held and local flight, foreign rejection, independent Classic/native summon, MID readback, restore, saved OFF
+PASS: three nearby same-element variants grouped, precise texture source logged, no writes on scan, distant/vanilla Pals untouched, restoration
+PASS: skill fruit sources and Crusher recipe gates; fruit definitions persist
+PASS: automatic dark Lamball wool applied and restored, gate requires restart
+PASS: independent body MID from constant donor; eye untouched; original restored
+PASS: preview selected variant, original selection restoration, eye untouched, cleanup
+PASS: rapid construction gate, native slider limits, door timing, verified bed owner and restoration
+PASS: independent inventory icon ON/OFF data gate, restored bytes and restart semantics
+PASS: clean-install module assembly with no companion folders
+PASS: native stock mesh property fallback, distance-independent loaded targets, nearby preview, authority and visibility rejection
+PASS: title modes, stock random branch, one import, save/reload, original restoration, distinct image gate, native brush preservation
+PASS: per-species row gates, partial registration, 203-species mapping, rate, lucky field untouched, boss excluded, restoration
+All 15 test scripts passed.
+All 1688 previous PalSchema files unchanged byte-for-byte.
+11 new station rows, only construction work changed; OFF by default.
+No PAK/IoStore files, third-party RemoterPalbox assets or code, or new custom creature models.
+Palworld not available, no live engine test. Mocked readback and restoration are not a guarantee of engine compatibility.

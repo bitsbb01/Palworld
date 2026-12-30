@@ -1,0 +1,9 @@
+Offline verification: 22 test scripts passed. No Palworld engine execution.
+Sources: original user UE4SS(6).log, existing 82-item private gear mapping,
+UE4SS documented UDataTable methods (docs.ue4ss.com/release/lua-api/classes/udatatable.html),
+PalworldModdingKit reflected declarations PalTechnologyData.h,
+PalTechnologyDataSet.h, PalTechnologyRecipeUnlockDataTableRow.h,
+PalTechnologyDataTableRowBase.h, PalUtility.h (localcc/PalworldModdingKit).
+These SDK declarations confirm function signatures but not native game
+implementation. In particular, uncaptured species capture/UI restrictions
+are not verified in the installed game. Native in-game readback is required.

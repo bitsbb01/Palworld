@@ -1,0 +1,35 @@
+Tests/test_auto_gear.lua: PASS: native normal-level gear only; zero cost readback; no duplicated request; blocked native gate; timeout and map rollback; persisted toggle; no multiplayer or unrelated rows
+Tests/test_auto_gear_basegetter.lua: PASS: native normal-level gear only; zero cost readback; no duplicated request; blocked native gate; timeout and map rollback; persisted toggle; no multiplayer or unrelated rows
+Tests/test_base_building.lua: PASS: fixed radius 1-5x, no compounding, new camps, persisted choice/relaunch, restoration, network guard, rejected engine range
+Tests/test_blueprints.lua: PASS: 5 original layouts, rotation, ownership/preflight, no writes before confirmation, occupied/base/ground rejection, one request per tick, verification, timeout and cancellation
+Tests/test_builder_menu.lua: PASS: mock F6 native gallery mount, material click, blueprint click, projected plan, F7/F8, balanced input and cleanup
+Tests/test_building_appearance.lua: PASS: default inactive, exact mesh/world/owner eligibility, one creation per tick, filter switching, distance restoration and delayed cleanup
+Tests/test_building_backend.lua: PASS: real Lua backend mock verifies UV arguments, material readback, child-only collision/replication, original render suppression/restoration and delayed destroy
+Tests/test_caution_retry.lua: PASS delayed appearance, close retry, unknown warning exclusion, saved OFF
+Tests/test_classic.lua: PASS: delayed restoration is readback-driven; 100 frames incur no repeat native call; failed restore releases native flag
+Tests/test_f6_builder.lua: PASS: 18 layouts/materials, rotation, native piece order, ground and overlap gates, stop on missing verification/context, cabin queue
+Tests/test_nearby_colors.lua: PASS: three nearby same-element variants grouped, precise texture source logged, no writes on scan, distant/vanilla Pals untouched, restoration
+Tests/test_new_recipe_gates.lua: PASS: skill fruit sources and Crusher recipe gates; fruit definitions persist
+Tests/test_pal_colors.lua: PASS: automatic dark Lamball wool applied and restored, gate requires restart
+Tests/test_pal_mid.lua: PASS: independent body MID from constant donor; eye untouched; original restored
+Tests/test_pal_preview.lua: PASS: preview selected variant, original selection restoration, eye untouched, cleanup
+Tests/test_phase2_controls.lua: PASS: rapid construction gate, native slider limits, door timing, verified bed owner and restoration
+Tests/test_phase2_inactive.lua: PASS: other Phase 2 modules idle; default terminal only probes controller outside a world
+Tests/test_phase2_new.lua: PASS: default revive/readback/persisted off, title presets next launch, old work preset retired, structural data gate
+Tests/test_startup.lua: PASS: clean-install module assembly with no companion folders
+Tests/test_terminal_fixed_designer.lua: PASS: 22k triangles, sections bounded with valid UVs; fixed designer preference, repeated clicks, delayed preview/replacement/restore
+Tests/test_terminal_pulse.lua: PASS: edge-only texture pulse timing, bounded imports, distance/click restoration, external edit preserved
+Tests/test_terminal_selection.lua: PASS: native stock mesh property fallback, distance-independent loaded targets, nearby preview, authority and visibility rejection
+Tests/test_title_background.lua: PASS: title modes, stock random branch, one import, save/reload, original restoration, distinct image gate, native brush preservation
+Tests/test_variant_gear.lua: PASS: variant-only capture matching exact native gear, no phantom or duplicate unlocks
+Tests/test_weight_rate.lua: PASS: precise weight selection 0.1/0.01/0.001; restore, persistence, external change guard, unrelated work rate unchanged
+Tests/test_wild_diversity.lua: PASS: 75% roll, all 8 forms before reuse, no immediate repeat, same entry stable, restores originals
+Tests/test_wild_forms.lua: PASS: per-species row gates, partial registration, 203-species mapping, rate, lucky field untouched, boss excluded, restoration
+Tests/test_work_context.lua: PASS: direct world-context GameInstance subsystem getter without enumeration; live work multiplier, cached and verified same-world replicated values, rollback, persistence, no unrelated writes, external/network guard
+Tests/test_work_speed.lua: PASS: live work multiplier, cached and verified same-world replicated values, rollback, persistence, no unrelated writes, external/network guard
+Tests/test_work_unavailable.lua: PASS: missing native subsystem preserves precise saved selection, no false applied claim, automatic diagnostic
+PASS: MapPal-style synthetic export, invalid/unsupported item rejection, original preview PNG decoding
+PASS: frame 1 800 changed display-border pixels only
+PASS: frame 2 800 changed display-border pixels only
+
+Mock and asset verification only; no Palworld runtime executed.

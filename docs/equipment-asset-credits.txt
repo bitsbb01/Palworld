@@ -1,0 +1,33 @@
+PRIVATE BUILD - source model credits and rights notes
+
+Ark Tek Pickaxe
+  photonmammoth (https://sketchfab.com/photonmammoth)
+  https://sketchfab.com/3d-models/ark-tek-pickaxe-34257ed740ae4496901f283434be667a
+  CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Adapted by Bitsbb01EquipmentSkins: fitted geometry, UV material grouping,
+  atlas and collection recolor; not affiliated with original creator.
+
+energy longbow form
+  Tetra (https://sketchfab.com/Tetraart)
+  https://sketchfab.com/3d-models/energy-longbow-form-dbc3860be46745b69d2566377b3644cc
+  CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Modified: rotated/scaled, dense duplicated effects omitted, decimation,
+  material swatches and recolor. Source license.txt included in attribution
+  wording above. No creator endorsement implied.
+
+Other supplied archives, as identified by archive/source names:
+  scrnaedelta(1).zip - ScornaXe (GLB generator: Tripo; no license/author embedded)
+  sim-bytes--manta-hydro-bow.zip - SimBytes Manta Hydro Bow
+  celestral fantasy-bow.zip - bow lp.fbx, creator not verified
+  cyber-axe-sylvaxe.zip - Sylvaxe, creator not verified
+  cyber pickaxe.zip - scifiaxe, creator not verified
+  glowy-magic-bow.zip - Glowy Magic Bow (embedded glTF copyright: melisa)
+  stylized-axe.zip - lowpoly.fbx (Hacha_Material), creator not verified
+
+The names are source identification, not a claim that a given person is the
+rights owner. No explicit license was supplied for the other archives. They
+are used only for the requesting user's private mod test; the conversion does
+not confer redistribution rights. Verify the original creator and license
+before any sharing, commercial use or public release. No original Palworld
+assets, protected game art or original archives are included in this update.
+No files are published to GitHub or any public mod repository.

@@ -1,0 +1,118 @@
+OFFLINE VERIFICATION
+19 Lua regression/test scripts passed, including new full geometry data and mock lifecycle/UV tests.
+36 BBA1 files (20 Stone / 16 Metal), 32604 triangles, 31 material entries, 24 base-color PNGs.
+Original source triangle area zero: 62226 discarded; 4 defective tangent vectors rebuilt.
+Confirmed triangle totals/indices/slot mappings, UV/section bounds, PNG integrity, no scans before opt-in, candidate filtering, and original restoration with delayed mock destruction.
+No live UE4SS/Palworld test; native material, UV1-3 marshaling, model appearance/orientation, streaming and real performance need local testing.
+
+--- Tests/test_base_building.lua
+BASE RADIUS 2.00x selected; awaiting verified base
+BASE RADIUS default BaseCampAreaRange 3500.0 -> 7000.0 cm; property readback verified
+BASE RADIUS 2.00x | 0 camp(s) | border test
+BASE RADIUS camp AreaRange 3500.0 -> 7000.0 cm; property readback verified
+BASE RADIUS 2.00x | 1 camp(s) | border test
+BASE RADIUS camp AreaRange 3500.0 -> 7000.0 cm; property readback verified
+BASE RADIUS camp AreaRange 3500.0 -> 7000.0 cm; property readback verified
+BASE RADIUS 2.00x | 3 camp(s) | border test
+BASE RADIUS 5.00x selected; awaiting verified base
+BASE RADIUS default BaseCampAreaRange 3500.0 -> 17500.0 cm; property readback verified
+BASE RADIUS 5.00x | 0 camp(s) | border test
+BASE RADIUS camp AreaRange 3500.0 -> 17500.0 cm; property readback verified
+BASE RADIUS camp AreaRange 3500.0 -> 17500.0 cm; property readback verified
+BASE RADIUS camp AreaRange 3500.0 -> 17500.0 cm; property readback verified
+BASE RADIUS 5.00x | 3 camp(s) | border test
+BASE RADIUS Vanilla (1x)
+BASE RADIUS 2.00x selected; awaiting verified base
+BASE RADIUS Waiting for standalone world
+BASE RADIUS default BaseCampAreaRange 3500.0 -> 7000.0 cm; property readback verified
+BASE RADIUS 2.00x | 0 camp(s) | border test
+BASE RADIUS camp AreaRange 3500.0 -> 7000.0 cm; property readback verified
+BASE RADIUS GetRange mismatch; radius restored
+BASE RADIUS Vanilla (1x)
+PASS: fixed radius 1-5x, no compounding, new camps, session opt-in, restoration, network guard, rejected engine range
+--- Tests/test_building_appearance.lua
+PASS: 36 source meshes, 32,604 triangles, exact slot counts, index/section limits and UV channels
+PASS: default inactive, exact mesh/world/owner eligibility, one creation per tick, filter switching, distance restoration and delayed cleanup
+--- Tests/test_building_backend.lua
+PASS: real Lua backend mock verifies UV arguments, material readback, child-only collision/replication, original render suppression/restoration and delayed destroy
+--- Tests/test_caution_retry.lua
+PASS delayed appearance, close retry, unknown warning exclusion, saved OFF
+--- Tests/test_classic.lua
+PASS fresh default ON; persisted OFF and ON; 
+PASS mapped summon press/hold/release, native notify, restore, active-Pal vanilla recall, disable and saved OFF; no extra hotkey
+--- Tests/test_nearby_colors.lua
+PASS: three nearby same-element variants grouped, precise texture source logged, no writes on scan, distant/vanilla Pals untouched, restoration
+--- Tests/test_new_recipe_gates.lua
+WORKSHOP data set OFF (restart)
+WORKSHOP data set ON (restart)
+WORKSHOP data set OFF (restart)
+WORKSHOP data set ON (restart)
+PASS: skill fruit sources and Crusher recipe gates; fruit definitions persist
+--- Tests/test_pal_colors.lua
+PAL COLORS startup: shuffle ON
+PAL COLOR APPEARANCE SheepBall element=Dark slot=0 source=SheepBall/Dark.png parent=MaterialInstanceConstant /Game/Pal/Model/Character/Monster/SheepBall/MI_Sheepball_Body.MI_Sheepball_Body
+PAL COLORS SheepBall Dark verified slots=1
+PAL COLOR APPEARANCE SheepBall element=Dark slot=0 source=SheepBall/Dark.png parent=MaterialInstanceConstant /Game/Pal/Model/Character/Monster/SheepBall/MI_Sheepball_Body.MI_Sheepball_Body
+PAL COLORS SheepBall Dark verified slots=1
+PAL COLORS startup: shuffle OFF; restart required after enabling
+PASS: automatic dark Lamball wool applied and restored, gate requires restart
+--- Tests/test_pal_mid.lua
+PAL COLORS startup: shuffle ON
+PAL COLORS original patterned body applied PinkCat Earth
+PAL COLOR APPEARANCE PinkCat element=Earth slot=0 source=ElementBody/Ground.png parent=MaterialInstanceConstant /Game/Pal/Model/Character/Monster/PinkCat/MI_PinkCat_Body.MI_PinkCat_Body
+PAL COLORS PinkCat Earth verified slots=1
+PASS: independent body MID from constant donor; eye untouched; original restored
+--- Tests/test_pal_preview.lua
+PAL COLORS startup: shuffle OFF; restart required after enabling
+PAL COLORS original patterned body applied BBW_PinkCat_Ice Ice
+PAL COLOR APPEARANCE BBW_PinkCat_Ice element=Ice slot=0 source=ElementBody/Ice.png parent=MaterialInstanceConstant /Game/Pal/Model/Character/Monster/PinkCat/MI_PinkCat_Body.MI_PinkCat_Body
+PAL PREVIEW BBW_PinkCat_Ice Ice verified slots=1
+PAL COLORS original patterned body applied BBW_PinkCat_Ice Ice
+PASS: preview selected variant, original selection restoration, eye untouched, cleanup
+--- Tests/test_phase2_controls.lua
+WORKSHOP data set ON (restart)
+WORKSHOP data set OFF (restart)
+BEDS verified 3 recovery fields at 2x
+BEDS verified 3 recovery fields at 3x
+BEDS verified 3 recovery fields at 5x
+PASS: rapid construction gate, native slider limits, door timing, verified bed owner and restoration
+--- Tests/test_phase2_inactive.lua
+PASS: new phase 2 runtime modules idle without native scans before activation
+--- Tests/test_phase2_new.lua
+PALBOX REVIVE 2.5 min selected; verifying
+PALBOX REVIVE 2.5 min | native readback
+PALBOX REVIVE Vanilla (10 min)
+PALBOX REVIVE 2.5 min selected; verifying
+PALBOX REVIVE 2.5 min | native readback
+PALBOX REVIVE Vanilla / session ended
+WORKSHOP data set ON (restart)
+WORKSHOP data set OFF (restart)
+PASS: revive opt-in/readback/restore, title presets next launch, work 2x validated range, structural data gate
+--- Tests/test_startup.lua
+PASS: clean-install module assembly with no companion folders
+--- Tests/test_terminal_fixed_designer.lua
+PASS: 22k triangles, sections bounded with valid UVs; fixed designer preference, repeated clicks, delayed preview/replacement/restore
+--- Tests/test_terminal_selection.lua
+PASS: native stock mesh property fallback, distance-independent loaded targets, nearby preview, authority and visibility rejection
+--- Tests/test_title_background.lua
+PASS: title modes, stock random branch, one import, save/reload, original restoration, distinct image gate, native brush preservation
+--- Tests/test_wild_diversity.lua
+PASS: 75% roll, all 8 forms before reuse, no immediate repeat, same entry stable, restores originals
+--- Tests/test_wild_forms.lua
+WILD FORMS native character table found; verifying species on demand
+WILD FORMS PinkCat row missing: BBW_PinkCat_Fire; keeping native entries
+WILD FORMS SheepBall row missing: BBW_SheepBall_Fire; keeping native entries
+WILD FORMS Alpaca row missing: BBW_Alpaca_Fire; keeping native entries
+WILD FORMS verified PinkCat (8 forms)
+WILD FORMS PinkCat -> BBW_PinkCat_Fire
+WILD FORMS verified SheepBall (8 forms)
+WILD FORMS SheepBall -> BBW_SheepBall_Fire
+WILD FORMS verified Alpaca (8 forms)
+WILD FORMS Alpaca -> BBW_Alpaca_Fire
+WILD FORMS verified PinkCat (8 forms)
+WILD FORMS PinkCat -> BBW_PinkCat_Fire
+WILD FORMS verified SheepBall (8 forms)
+WILD FORMS SheepBall -> BBW_SheepBall_Fire
+WILD FORMS verified Alpaca (8 forms)
+WILD FORMS Alpaca -> BBW_Alpaca_Fire
+PASS: per-species row gates, partial registration, 203-species mapping, rate, lucky field untouched, boss excluded, restoration

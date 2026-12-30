@@ -1,0 +1,14 @@
+v0.7.11 — Lua 5.4 mock verification
+
+PASS 1: exact log-matching world-owned BP subclass accepted, duplicate enumerations deduplicated, saved settings reapplied
+PASS 2: all work and weight selections cycle, precision preserved, Native Original restores without cross-feature changes
+PASS 3: network guard and reversible map cleanup
+PASS 4: ambiguous local subsystems fail closed
+PASS 5: foreign worlds, defaults and near-match classes rejected
+PASS 6: cache mismatch protected
+PASS 7: external change preserved
+PASS 8: legacy context getter still works
+PASS 9: direct Blueprint class enumeration fallback
+PASS 10: second field refusal rolls back live field
+
+Actual game execution unavailable.

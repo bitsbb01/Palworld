@@ -1,0 +1,64 @@
+{
+  "BB01_PaldiumMiningSite": {
+    "Name": "Paldium Mining Site",
+    "Description": "A small excavation site for Paldium Fragments. Assign mining Pals to extract the crystals.",
+    "BlueprintClassName": "BP_BuildObject_CopperPit",
+    "BlueprintClassSoft": "/Game/Pal/Blueprint/MapObject/BuildObject/BP_BuildObject_CopperPit.BP_BuildObject_CopperPit_C",
+    "IconTexture": "$resource/Bitsbb01PaldiumMiningSite/paldium_mine",
+    "Hp": 4000,
+    "Hp_PVP": 4000,
+    "Defense": 2,
+    "Defense_PVP": 6,
+    "MaterialType": "Stone",
+    "MaterialSubType": "Stone",
+    "bBelongToBaseCamp": true,
+    "bShowHPGauge": true,
+    "DeteriorationDamage": 0.2,
+    "BuildingData": {
+      "TypeA": "Product",
+      "TypeB": "Prod_Resource",
+      "TypeUIDisplay": "Deforest_Mining",
+      "Rank": 1,
+      "RequiredBuildWorkAmount": 10000.0,
+      "Material1_Id": "Stone",
+      "Material1_Count": 50,
+      "Material2_Id": "Wood",
+      "Material2_Count": 20,
+      "Material3_Id": "Pal_crystal_S",
+      "Material3_Count": 10,
+      "bIsInstallOnlyOnBase": false,
+      "bIsInstallOnlyInDoor": false,
+      "bIsInstallOnlyHubAround": false,
+      "BuildExpRate": 3.64
+    },
+    "Assignments": [
+      {
+        "WorkSuitability": "Mining",
+        "WorkSuitabilityRank": 1,
+        "bPlayerWorkable": true,
+        "bBaseCampWorkerWorkable": true,
+        "WorkType": "ProductResource_Mining_OnFacility",
+        "WorkActionType": "Mining",
+        "WorkerMaxNum": 3,
+        "AffectSanityValue": -0.15,
+        "AffectFullStomachValue": 1.0
+      }
+    ],
+    "ItemProductData": {
+      "Product_Id": "Pal_crystal_S",
+      "RequiredWorkAmount": 2000.0,
+      "AutoWorkAmountBySec": 0.0
+    },
+    "Technology": {
+      "UnlockBuildObjects": [
+        "BB01_PaldiumMiningSite"
+      ],
+      "IconName": "BB01_PaldiumMiningSite",
+      "IsBossTechnology": false,
+      "Name": "Paldium Mining Site",
+      "Description": "Unlocks a basic excavation site that produces Paldium Fragments.",
+      "LevelCap": 7,
+      "Cost": 2
+    }
+  }
+}

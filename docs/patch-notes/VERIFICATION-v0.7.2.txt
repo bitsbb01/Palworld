@@ -1,0 +1,25 @@
+Offline verification: v0.7.2 Phase2 patch
+Baseline rock064: SHA-256 comparison, all pre-existing asset files identical.
+New Crusher and skill fruit folders byte-identical to v0.6.6.
+All sphere-associated files and main.lua sphere callbacks unchanged.
+All classic throw code unchanged; supplied preference off for isolation.
+All new JSON parses. Rapid build and free structures files disabled.
+75% variant rate and enabled preference.
+16 Lua mock suites passed: real Unreal engine still untested.
+Tests:
+Tests/test_base_building.lua
+Tests/test_caution_retry.lua
+Tests/test_classic.lua
+Tests/test_nearby_colors.lua
+Tests/test_new_recipe_gates.lua
+Tests/test_pal_colors.lua
+Tests/test_pal_mid.lua
+Tests/test_pal_preview.lua
+Tests/test_phase2_controls.lua
+Tests/test_phase2_inactive.lua
+Tests/test_phase2_new.lua
+Tests/test_startup.lua
+Tests/test_terminal_selection.lua
+Tests/test_title_background.lua
+Tests/test_wild_diversity.lua
+Tests/test_wild_forms.lua

@@ -1,0 +1,14 @@
+{
+  "DT_MapObjectItemProductDataTable_Common": {
+    "BB01_PaldiumMiningSite": {
+      "Product_Id": "Pal_crystal_S",
+      "RequiredWorkAmount": 2000.0,
+      "AutoWorkAmountBySec": 0.0
+    },
+    "BB01_PaldiumMiningSiteII": {
+      "Product_Id": "Pal_crystal_S",
+      "RequiredWorkAmount": 1000.0,
+      "AutoWorkAmountBySec": 0.0
+    }
+  }
+}

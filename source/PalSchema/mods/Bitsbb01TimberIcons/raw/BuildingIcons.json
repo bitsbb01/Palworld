@@ -1,0 +1,64 @@
+{
+  "DT_BuildObjectIconDataTable": {
+    "Wooden_foundation": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_Floor"
+    },
+    "Wooden_TriangleFoundation": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_FloorTryangle"
+    },
+    "Wooden_wall": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_Wall"
+    },
+    "Wood_WindowWall": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_WallWindow"
+    },
+    "Wooden_DoorWall": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_Doorbase"
+    },
+    "Wooden_DiagonalWall": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_WallDiagonal"
+    },
+    "Wood_TriangleWall": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_WallTryangle"
+    },
+    "Wood_TriangleWallReverse": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_WallTryangleReverse"
+    },
+    "Wooden_roof": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_Roof"
+    },
+    "Wooden_TriangleRoof": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_RoofTriangle"
+    },
+    "Wood_SlantedRoof": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_RoofB"
+    },
+    "Wooden_SlopedRoofCorner": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_SlopedRoofCorner"
+    },
+    "Wooden_SlopedRoofCornerReverse": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_SlopedRoofCornerReverse"
+    },
+    "Wooden_TriangleStairsCorner": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_RoofCorner"
+    },
+    "Wooden_PyramidRoof": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_PyramidRoof"
+    },
+    "Wooden_stair": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_Stair"
+    },
+    "Wooden_Pillar": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_Pillar"
+    },
+    "Wood_Fence": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_Fence"
+    },
+    "Wood_DiagonalFence": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_DiagonalFence"
+    },
+    "Wooden_WallGate": {
+      "SoftIcon": "$resource/Bitsbb01TimberIcons/BBW_Timber_WallGate"
+    }
+  }
+}
