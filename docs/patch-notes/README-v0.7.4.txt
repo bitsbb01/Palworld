@@ -54,15 +54,6 @@ WHAT'S INCLUDED
   No changes to Pal variants, equipment, classic throwing, sphere modules,
   skill fruits, crusher, or LazyBuilder settings and blueprint functionality.
 
-RIGHTS / SOURCE
-Private user-provided references: StoneBuilding P (Nexus mod 6294) and
-MetalBuilding (Nexus mod 6280); UEModel and PNG exports supplied by the user.
-Original mod authors retain their rights. Not a grant of redistribution permission.
-No original PAK, raw cooked assets, stock game textures or external mod scripts
-are distributed in this patch. Do not publish the converted assets to GitHub,
-Nexus or any public site without appropriate asset rights. A public Workshop
-release requires cleared assets or original building designs.
-
 ROLLBACK
 Restore main.lua, bbpv_hub_menu.lua and bbpv_terminal_geometry_backend.lua
 from the backed-up v0.7.3 installation. Remove only the three new
