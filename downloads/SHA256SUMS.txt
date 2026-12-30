@@ -9,3 +9,4 @@ a80c6b569faf0f0b241d1031c5e6c2e40284cad2b05c84aba6c25eca06ec5ee8  Bitsbb01Worksh
 7ca32f6cfc18dfe063ec8123269fa692b7447bfa24e78422356f494cab010fe8  Bitsbb01Workshop-v0.7.24-Expanded-F6-Builder.zip
 7011a70404674e7fe614fdca2ce9050040358b6ecdff7ee7d5d1f892e9b6090b  Bitsbb01Workshop-v0.7.24-F6-Builder-30-Layouts.zip
 a0197a6041343844708689a98f018c43a33bef049af037dc5e63f391c647b9ae  Bitsbb01Workshop-v0.7.25-Stock-Coal-and-Quartz.zip
+757ae7da658e3347b99066a343ddcab91c2d1e6d719190f7b27549fe13b9b15e  Bitsbb01Workshop-v0.7.26-Builder-Terminal-Mines.zip

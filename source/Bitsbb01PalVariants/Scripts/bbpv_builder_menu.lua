@@ -1,8 +1,6 @@
 -- Original Workshop F6 gallery, attached to the native player HUD.
 -- No dependency on Lazy Builder or a copied UI. Only our own widgets are removed.
 local M={}
-local btn="/Game/Pal/Blueprint/UI/UserInterface/ESCMenu/WBP_MenuESC_Button_S.WBP_MenuESC_Button_S_C"
-local event=btn..":BndEvt__WBP_MenuESC_Button_WBP_PalInvisibleButton_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature"
 local function try(f,...)if type(f)~="function"then return end;local ok,v=pcall(f,...);if ok then return v end end
 local function get(o,k)return try(function()return o[k]end)end
 local function invoke(o,k,...)local a=table.pack(...);return pcall(function()return o[k](o,table.unpack(a,1,a.n))end)end
@@ -52,18 +50,27 @@ local function mount(parent,panel)
   slot=need(parent,"AddChildToOverlay",panel);assert(valid(slot));need(slot,"SetHorizontalAlignment",0);need(slot,"SetVerticalAlignment",0)
  end
 end
-local function text(s,body,x,y,w,h)
- local t=widget(s.tree,"TextBlock");label(t,body);at(s.panel,t,x,y,w,h);need(t,"SetVisibility",3);return t
+local function text(s,body,x,y,w,h,size,center)
+ local t=widget(s.tree,"TextBlock");label(t,body);at(s.panel,t,x,y,w,h)
+ pcall(function()local f=t.Font;f.Size=size or 18;t:SetFont(f)end)
+ call(t,"SetClipping",1);call(t,"SetAutoWrapText",false)
+ if center then call(t,"SetJustification",1)end
+ need(t,"SetVisibility",3);return t
 end
 local function border(s,x,y,w,h,col)
  local b=widget(s.tree,"Border");need(b,"SetBrushColor",col);at(s.panel,b,x,y,w,h);need(b,"SetVisibility",3);return b
 end
+-- The visual controls are private widgets. Click zones are resolved in logical
+-- viewport coordinates by the UE4SS mouse keybind while native gameplay is locked.
 local function button(s,title,key,x,y,w,h)
- local b=need(s.lib,"Create",s.hud,s.buttonClass,s.pc);assert(valid(b),"native button unavailable")
- local t=get(b,"Text_Main");assert(valid(t),"native button label unavailable");label(t,title)
- at(s.panel,b,x,y,w,h);s.actions[addr(b)]=key;return b
+ local b=border(s,x,y,w,h,color(.09,.17,.21,1))
+ local t=text(s,title,x+4,y+math.max(0,math.floor((h-26)/2)),w-8,26,17,true)
+ local zone={x=x,y=y,w=w,h=h,key=key}
+ s.zones[#s.zones+1]=zone
+ return {bg=b,label=t,zone=zone}
 end
-local function buttonText(b,title)label(get(b,"Text_Main"),title)end
+local function visibleButton(b,on)call(b.bg,"SetVisibility",on and 3 or 1);call(b.label,"SetVisibility",on and 3 or 1)end
+local function buttonText(b,title)label(b.label,title)end
 local function lineCorners(t)
  local a=math.rad(t.Yaw);local c,s=math.cos(a),math.sin(a)
  local wall=t.kind=="wall"or t.kind=="door"or t.kind=="window"
@@ -75,70 +82,73 @@ end
 M.lineCorners=lineCorners
 function M.install(mods,folder,engine,log)
  local projection=dofile(folder.."bbpv_builder_projection.lua")
- local self={};local s=nil;local opened=false;local page,material=1,1;local hook=false;local registered=false;local galleryError=false;local lastStatus=""
+ local input=dofile(folder.."bbpv_builder_input.lua")
+ local A={valid=valid,invoke=invoke,get=get,call=call}
+ local self={};local s=nil;local opened=false;local page,material=1,1;local registered=false;local galleryError=false;local lastStatus=""
+ local lease,releaseTicks=nil,nil
+ local idleTicks=0;local previousPhase="idle"
  local function say(x)log("F6 BUILDER UI "..x)end
- local function close()
+ local function releaseNow()
+  if input.release(A,lease)then lease=nil;releaseTicks=nil;return true end
+  return false
+ end
+ local function close(immediately)
   opened=false
-  if not s then return end
-  if valid(s.gallery)then call(s.gallery,"SetVisibility",1)end
-  if valid(s.pc)then
-   if s.look then call(s.pc,"SetIgnoreLookInput",false);s.look=nil end
-   if s.move then call(s.pc,"SetIgnoreMoveInput",false);s.move=nil end
-   if s.input then
-    call(s.lib,"SetInputMode_GameOnly",s.pc,false);s.input=nil
-    pcall(function()s.pc.bShowMouseCursor=s.cursor end)
-   end
-  end
+  if s and valid(s.gallery)then call(s.gallery,"SetVisibility",1)end
+  if lease then if immediately then releaseNow()else releaseTicks=2 end end
  end
  local function hideLines()
   if s then for _,r in ipairs(s.lines or{})do call(r.w,"SetVisibility",1)end end
  end
+ local function hideStatus()
+  if s then call(s.status,"SetVisibility",1);call(s.reason,"SetVisibility",1)end
+  hideLines()
+ end
  function self.cleanup()
-  close();hideLines()
+  close(true);hideStatus()
   if s and valid(s.rootPanel or s.panel)then call(s.rootPanel or s.panel,"RemoveFromParent")end
-  s=nil;lastStatus="";engine.cleanup()
+  s=nil;lastStatus="";idleTicks=0;previousPhase="idle";engine.cleanup()
  end
  local function refresh()
   if not s then return end
   label(s.pageLabel,"Page "..page.." / "..math.ceil(#engine.catalog/6).."   |   "..engine.materials[material].name)
   for i,c in ipairs(s.cards)do
    local idx=(page-1)*6+i;local d=engine.catalog[idx]
-   need(c.image,"SetVisibility",d and 3 or 1);need(c.button,"SetVisibility",d and 0 or 1)
+   need(c.image,"SetVisibility",d and 3 or 1);visibleButton(c.button,d~=nil)
    need(c.detail,"SetVisibility",d and 3 or 1)
    if d then
     buttonText(c.button,d.name);local count=engine.describe and engine.describe(idx,material)
-    label(c.detail,d.desc..(count and (" · "..tostring(count).." pcs")or ""))
-    s.actions[addr(c.button)]="choose:"..idx
+    label(c.detail,count and (tostring(count).." pieces")or "")
+    c.button.zone.key="choose:"..idx
     local texture=s.textures[idx]
     if not valid(texture)then
      local source=folder.."../BuilderPreviews/"..(d.preview or string.format("%02d",idx)..".png")
      if readFile(source)then texture=call(s.renderer,"ImportFileAsTexture2D",s.hud,source);if valid(texture)then s.textures[idx]=texture end end
     end
     if valid(texture)then call(c.image,"SetBrushFromTexture",texture,true)end
-   else s.actions[addr(c.button)]=nil end
+   else c.button.zone.key=nil end
   end
  end
  local function make(h,pc)
   local tree=get(h,"WidgetTree");assert(valid(tree),"HUD widget tree unavailable")
   local parent=rootPanel(h,tree);assert(valid(parent),"HUD root is not a supported panel")
-  local lib=find("/Script/UMG.Default__WidgetBlueprintLibrary");local clazz=find(btn)
-  if not valid(clazz)then clazz=try(LoadAsset,btn)end
-  assert(valid(lib)and valid(clazz),"native button class missing")
+  local lib=find("/Script/UMG.Default__WidgetBlueprintLibrary")
+  assert(valid(lib),"widget library missing")
   local panel=widget(tree,"CanvasPanel")
-  s={hud=h,pc=pc,tree=tree,panel=panel,rootPanel=panel,lib=lib,buttonClass=clazz,renderer=find("/Script/Engine.Default__KismetRenderingLibrary"),projection=find("/Script/UMG.Default__WidgetLayoutLibrary"),actions={},cards={},textures={},lines={}}
+  s={hud=h,pc=pc,tree=tree,panel=panel,rootPanel=panel,lib=lib,renderer=find("/Script/Engine.Default__KismetRenderingLibrary"),projection=find("/Script/UMG.Default__WidgetLayoutLibrary"),zones={},cards={},textures={},lines={}}
   mount(parent,panel);need(panel,"SetVisibility",4)
   -- Fullscreen root for status and click-through projected plan; gallery is separate child.
-  s.status=text(s,"",-490,248,980,34);need(s.status,"SetVisibility",1)
-  s.reason=text(s,"",-490,285,980,34);need(s.reason,"SetVisibility",1)
+  s.status=text(s,"",-440,248,880,30,19,true);need(s.status,"SetVisibility",1)
+  s.reason=text(s,"",-440,280,880,28,16,true);need(s.reason,"SetVisibility",1)
   s.gallery=widget(tree,"CanvasPanel");local gs=need(panel,"AddChildToCanvas",s.gallery);assert(valid(gs))
   need(gs,"SetAnchors",{Minimum={X=0,Y=0},Maximum={X=1,Y=1}});need(gs,"SetOffsets",{Left=0,Top=0,Right=0,Bottom=0});need(gs,"SetZOrder",900)
   need(s.gallery,"SetVisibility",1)
   local root=s.panel;s.panel=s.gallery
   border(s,-505,-335,1010,670,color(.025,.045,.065,.97))
   border(s,-505,-335,1010,5,color(.08,.72,.69,1))
-  text(s,"WORKSHOP BUILDER",-475,-312,630,42)
-  text(s,"Choose a plan  •  F7 pin  •  F7 confirm placement",-475,-269,950,34)
-  s.pageLabel=text(s,"",-475,-228,390,35)
+  text(s,"WORKSHOP BUILDER",-475,-312,650,40,24)
+  text(s,"Select a plan and material. F7 pins, then confirms.",-475,-269,950,32,18)
+  s.pageLabel=text(s,"",-475,-228,390,32,18)
   button(s,"Wood","mat:1",-70,-230,130,38)
   button(s,"Stone","mat:2",65,-230,130,38)
   button(s,"Metal","mat:3",200,-230,130,38)
@@ -149,34 +159,34 @@ function M.install(mods,folder,engine,log)
    border(s,x,y,305,205,color(.055,.09,.12,1))
    local im=widget(tree,"Image");at(s.gallery,im,x+8,y+8,289,133);need(im,"SetVisibility",3)
    local b=button(s,"","",x+8,y+144,289,36)
-   local detail=text(s,"",x+12,y+181,285,24);s.cards[i]={image=im,button=b,detail=detail}
+   local detail=text(s,"",x+12,y+181,285,24,15,true);s.cards[i]={image=im,button=b,detail=detail}
   end
   button(s,"Previous","prev",-475,260,160,42);button(s,"Next","next",315,260,160,42)
-  text(s,"F7 pin and inspect  |  F8 stop  |  free placement test",-300,266,610,34)
+  text(s,"Q / E: page   •   F8: cancel",-280,266,560,26,16,true)
   s.panel=root
   refresh()
  end
  local function open()
   galleryError=false
   local h,pc=hud();if not valid(h)then say("Open skipped: enter standalone gameplay");return false end
+  if lease then say("Wait for the previous UI input lease to release");return false end
   if get(pc,"bShowMouseCursor")~=false then say("Open skipped: close other game menus first");return false end
   if s and(not same(s.hud,h)or not same(s.pc,pc))then self.cleanup()end
   if not s then local ok,e=pcall(make,h,pc);if not ok then self.cleanup();say("Gallery unavailable: "..tostring(e));galleryError=true;return false end end
-  s.cursor=false;s.input=true
-  local ok,e=pcall(function()
-   need(s.gallery,"SetVisibility",0)
-   pc.bShowMouseCursor=true
-   need(s.lib,"SetInputMode_GameAndUIEx",pc,s.cards[1].button,0,false,false)
-   need(pc,"SetIgnoreMoveInput",true);s.move=true
-   need(pc,"SetIgnoreLookInput",true);s.look=true
-   refresh()
-  end)
-  if not ok then close();say("Input mode rejected: "..tostring(e));return false end
-  opened=true;hideLines();say("Gallery open");return true
+  local pawn=call(pc,"K2_GetPawn")
+  local gi=call(find("/Script/Engine.Default__GameplayStatics"),"GetGameInstance",pawn)
+  if not valid(gi)then gi=call(call(pawn,"GetWorld"),"GetGameInstance")end
+  local ui=find("/Script/Pal.Default__PalUIUtility")
+  if not valid(ui)or not valid(gi)then say("Gallery input prerequisites unavailable");return false end
+  local l,why,partial=input.acquire(A,{pc=pc,lib=s.lib,ui=ui,gi=gi,focus=s.hud,key=FName("Bitsbb01WorkshopBuilderModal")})
+  if not l then lease=partial;releaseNow();say("Gallery not opened: "..tostring(why));return false end
+  lease=l
+  local ok,e=pcall(function()need(s.gallery,"SetVisibility",0);refresh()end)
+  if not ok then close(true);say("Gallery open failed: "..tostring(e));return false end
+  opened=true;hideStatus();say("Gallery open; native gameplay and shortcuts locked, UI-only input");return true
  end
- local function click(c)
-  if not opened or not s then return end
-  local obj=call(c,"get")or c;local k=s.actions[addr(obj)];if not k then return end
+ local function action(k)
+  if not opened or not s or not k then return end
   local ok,e=pcall(function()
    if k=="close"then close()
    elseif k=="prev"then page=math.max(1,page-1);refresh()
@@ -187,7 +197,15 @@ function M.install(mods,folder,engine,log)
     if result then close()else say(tostring(msg))end
    end
   end)
-  if not ok then say("Click failed: "..tostring(e));close()end
+  if not ok then say("Click failed: "..tostring(e));close(true)end
+ end
+ local function mouseClick()
+  if not opened or not s or not input.healthy(A,lease) then return end
+  local position=call(s.projection,"GetMousePositionOnViewport",s.pc)
+  local dims=call(s.projection,"GetViewportSize",s.pc)
+  local dpi=call(s.projection,"GetViewportScale",s.pc)
+  local key=input.hit(s.zones,get(position,"X"),get(position,"Y"),get(dims,"X"),get(dims,"Y"),dpi)
+  action(key)
  end
  local function project(world)
   local out={}
@@ -229,7 +247,7 @@ function M.install(mods,folder,engine,log)
   for i=used+1,#s.lines do call(s.lines[i].w,"SetVisibility",1)end
  end
  local function binding(key,fn)
-  if Key and Key[key]and type(RegisterKeyBind)=="function"then local ok,e=pcall(RegisterKeyBind,Key[key],function()ExecuteInGameThread(function()local success,err=pcall(fn);if not success then say("Key "..key.." failed: "..tostring(err));close();engine.cancel()end end)end);if not ok then say("Unable to bind "..key..": "..tostring(e))end;return ok end
+  if Key and Key[key]and type(RegisterKeyBind)=="function"then local ok,e=pcall(RegisterKeyBind,Key[key],function()ExecuteInGameThread(function()local success,err=pcall(fn);if not success then say("Key "..key.." failed: "..tostring(err));close(true);engine.cancel()end end)end);if not ok then say("Unable to bind "..key..": "..tostring(e))end;return ok end
  end
  local function key6()
   if opened then close();return end
@@ -240,37 +258,48 @@ function M.install(mods,folder,engine,log)
   if registered then return true end
   if readFile(mods.."LazyBuilder/Scripts/main.lua")then say("Existing LazyBuilder detected; Workshop F6 disabled to avoid conflict");registered=true;return false end
   if type(RegisterKeyBind)~="function"or not Key or not Key.F6 then return false end
-  if not hook then
-   try(LoadAsset,btn)
-   if not valid(find(btn))then return false end
-   local ok,e=pcall(RegisterHook,event,click);if not ok then say("Click hook unavailable: "..tostring(e));return false end
-   hook=true
-  end
+  if not Key.LEFT_MOUSE_BUTTON then say("Mouse key unavailable; refusing click-through gallery");return false end
+  if not binding("LEFT_MOUSE_BUTTON",mouseClick)then return false end
   binding("F6",key6)
-  binding("F7",function()if not opened then local p=engine.status().phase;if p=="aim"or p=="pinned"then engine.commit()end end end)
-  binding("F8",function()if opened then close()end;if engine.status().phase~="idle"then engine.cancel();hideLines()end end)
-  binding("LEFT_ARROW",function()if not opened then engine.rotate(-90)end end)
-  binding("RIGHT_ARROW",function()if not opened then engine.rotate(90)end end)
-  binding("UP_ARROW",function()if not opened then engine.raise(25)end end)
-  binding("DOWN_ARROW",function()if not opened then engine.raise(-25)end end)
-  registered=true;say("F6 gallery / F7 pin then confirm / F8 cancel registered");return true
+  binding("Q",function()action("prev")end)
+  binding("E",function()action("next")end)
+  if Key.ESCAPE then binding("ESCAPE",function()if opened then close()end end)end
+  binding("F7",function()if not opened and not lease then local p=engine.status().phase;if p=="aim"or p=="pinned"then engine.commit()end end end)
+  binding("F8",function()if opened then close()end;if engine.status().phase~="idle"then engine.cancel();hideStatus()end end)
+  binding("LEFT_ARROW",function()if not opened and not lease then engine.rotate(-90)end end)
+  binding("RIGHT_ARROW",function()if not opened and not lease then engine.rotate(90)end end)
+  binding("UP_ARROW",function()if not opened and not lease then engine.raise(25)end end)
+  binding("DOWN_ARROW",function()if not opened and not lease then engine.raise(-25)end end)
+  registered=true;say("v0.7.26 modal gallery / F7 pin then confirm / F8 cancel registered");return true
  end
  function self.tick()
+  -- The press that chose a plan must never leak into gameplay when the menu closes.
+  if not opened and lease then
+   if releaseTicks and releaseTicks>0 then releaseTicks=releaseTicks-1;return end
+   if valid(lease.pc)and call(lease.pc,"IsInputKeyDown",{KeyName=FName("LeftMouseButton")})==true then return end
+   if not releaseNow()then return end
+  end
   if not s then return end
   if not valid(s.hud)or not valid(s.pc)or call(s.hud,"IsVisible")~=true then self.cleanup();return end
   if opened then
-   if get(s.pc,"bShowMouseCursor")~=true then close()end
+   if not input.healthy(A,lease)then say("Gallery input ownership changed; closing safely");close(true)end
    return
   end
   local st=engine.status()
   if st.phase=="aim"or st.phase=="pinned"then engine.aimTick();st=engine.status()end
-  if st.phase=="idle"and st.reason=="Choose a blueprint with F6"then call(s.status,"SetVisibility",1);call(s.reason,"SetVisibility",1);hideLines();return end
+  if st.phase=="idle"then
+   if previousPhase~="idle"then idleTicks=6 end
+   previousPhase="idle"
+   if idleTicks<=0 or st.reason=="World changed"or st.reason=="Choose a blueprint with F6"then hideStatus();return end
+   idleTicks=idleTicks-1
+  else idleTicks=0;previousPhase=st.phase end
   local previewing=st.phase=="aim"or st.phase=="pinned"
   local msg=previewing and (engine.catalog[st.design].name.." · "..engine.materials[st.material].name.." · "..(st.size or "").." · "..(st.phase=="pinned"and "PINNED"or "AIM").." · "..st.done.."/"..st.total.." pieces")or st.reason
+  if previewing and not st.valid then msg=st.reason end
   if lastStatus~=msg then label(s.status,msg);lastStatus=msg end
   call(s.status,"SetVisibility",3)
-  local instructions=st.phase=="aim"and (st.reason.." | F7 pin · arrows rotate/height") or st.phase=="pinned"and (st.reason.." | F8 cancel") or st.phase=="build"and "Remaining pieces outlined | F8 stops" or "F6 opens the catalogue"
-  label(s.reason,instructions);call(s.reason,"SetVisibility",3)
+  local instructions=st.phase=="aim"and ("F7 pin • arrows rotate/height • F8 cancel") or st.phase=="pinned"and ("F7 confirm • walk freely • F8 cancel") or st.phase=="build"and "Remaining pieces outlined | F8 stops" or ""
+  label(s.reason,instructions);call(s.reason,"SetVisibility",instructions~=""and 3 or 1)
   local ok,e=pcall(wire,st);if not ok then hideLines();if not galleryError then say("Screen-projected wireframe unavailable: "..tostring(e));galleryError=true end end
  end
  return self

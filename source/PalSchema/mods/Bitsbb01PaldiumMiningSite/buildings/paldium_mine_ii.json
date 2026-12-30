@@ -59,7 +59,7 @@
       "IsBossTechnology": false,
       "Name": "Paldium Mining Site II",
       "Description": "Unlocks a larger Paldium mining site with reduced work required per fragment.",
-      "LevelCap": 39,
+      "LevelCap": 17,
       "Cost": 3
     }
   }

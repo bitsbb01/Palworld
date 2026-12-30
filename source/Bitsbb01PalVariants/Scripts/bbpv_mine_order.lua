@@ -54,7 +54,7 @@ function M.scan(tables,log)
   if type(rows)=="table"then
    local found=0
    for k,row in pairs(rows)do
-    if (get(row,"LevelCap")==7 or get(row,"LevelCap")==39) and get(row,"IsBossTechnology")==false then
+    if (get(row,"LevelCap")==5 or get(row,"LevelCap")==17) and get(row,"IsBossTechnology")==false then
      local name=type(k)=="string"and k or call(k,"ToString")
      if type(name)=="string"then
       found=found+1
@@ -63,7 +63,7 @@ function M.scan(tables,log)
      if found>=48 then break end
     end
    end
-   log("MINE technology diagnostics only; level 7/39 rows listed="..found)
+   log("MINE technology diagnostics only; level 5/17 rows listed="..found)
   else log("MINE technology diagnostics: GetRowMap unavailable; export DT_TechnologyRecipeUnlock_Common")end
  end
  return verified==#pairsToSort

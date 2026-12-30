@@ -57,7 +57,7 @@
       "IsBossTechnology": false,
       "Name": "Paldium Mining Site",
       "Description": "Unlocks a basic excavation site that produces Paldium Fragments.",
-      "LevelCap": 7,
+      "LevelCap": 5,
       "Cost": 2
     }
   }

@@ -1,0 +1,2045 @@
+{
+  "note": "Workshop custom IDs only; registration depends on local assets and compatible data. Arianrhod optional.",
+  "byBase": {
+    "LunabiPal": [
+      "BBW_LunabiPal_Fire",
+      "BBW_LunabiPal_Leaf",
+      "BBW_LunabiPal_Electricity",
+      "BBW_LunabiPal_Ice",
+      "BBW_LunabiPal_Earth",
+      "BBW_LunabiPal_Dragon",
+      "BBW_LunabiPal_Dark",
+      "BBW_LunabiPal_Normal"
+    ],
+    "Alpaca": [
+      "BBW_Alpaca_Fire",
+      "BBW_Alpaca_Water",
+      "BBW_Alpaca_Leaf",
+      "BBW_Alpaca_Electricity",
+      "BBW_Alpaca_Ice",
+      "BBW_Alpaca_Earth",
+      "BBW_Alpaca_Dragon",
+      "BBW_Alpaca_Dark"
+    ],
+    "AmaterasuWolf": [
+      "BBW_AmaterasuWolf_Water",
+      "BBW_AmaterasuWolf_Leaf",
+      "BBW_AmaterasuWolf_Electricity",
+      "BBW_AmaterasuWolf_Ice",
+      "BBW_AmaterasuWolf_Earth",
+      "BBW_AmaterasuWolf_Dragon",
+      "BBW_AmaterasuWolf_Dark",
+      "BBW_AmaterasuWolf_Normal"
+    ],
+    "Anubis": [
+      "BBW_Anubis_Fire",
+      "BBW_Anubis_Water",
+      "BBW_Anubis_Leaf",
+      "BBW_Anubis_Electricity",
+      "BBW_Anubis_Ice",
+      "BBW_Anubis_Dragon",
+      "BBW_Anubis_Dark",
+      "BBW_Anubis_Normal"
+    ],
+    "BadCatgirl": [
+      "BBW_BadCatgirl_Fire",
+      "BBW_BadCatgirl_Water",
+      "BBW_BadCatgirl_Leaf",
+      "BBW_BadCatgirl_Electricity",
+      "BBW_BadCatgirl_Ice",
+      "BBW_BadCatgirl_Earth",
+      "BBW_BadCatgirl_Dragon",
+      "BBW_BadCatgirl_Normal"
+    ],
+    "Baphomet": [
+      "BBW_Baphomet_Water",
+      "BBW_Baphomet_Leaf",
+      "BBW_Baphomet_Electricity",
+      "BBW_Baphomet_Ice",
+      "BBW_Baphomet_Earth",
+      "BBW_Baphomet_Dragon",
+      "BBW_Baphomet_Dark",
+      "BBW_Baphomet_Normal"
+    ],
+    "Bastet": [
+      "BBW_Bastet_Fire",
+      "BBW_Bastet_Water",
+      "BBW_Bastet_Leaf",
+      "BBW_Bastet_Electricity",
+      "BBW_Bastet_Ice",
+      "BBW_Bastet_Earth",
+      "BBW_Bastet_Dragon",
+      "BBW_Bastet_Normal"
+    ],
+    "BerryGoat": [
+      "BBW_BerryGoat_Fire",
+      "BBW_BerryGoat_Water",
+      "BBW_BerryGoat_Electricity",
+      "BBW_BerryGoat_Ice",
+      "BBW_BerryGoat_Earth",
+      "BBW_BerryGoat_Dragon",
+      "BBW_BerryGoat_Dark",
+      "BBW_BerryGoat_Normal"
+    ],
+    "BirdDragon": [
+      "BBW_BirdDragon_Water",
+      "BBW_BirdDragon_Leaf",
+      "BBW_BirdDragon_Electricity",
+      "BBW_BirdDragon_Ice",
+      "BBW_BirdDragon_Earth",
+      "BBW_BirdDragon_Dragon",
+      "BBW_BirdDragon_Dark",
+      "BBW_BirdDragon_Normal"
+    ],
+    "BlackCentaur": [
+      "BBW_BlackCentaur_Fire",
+      "BBW_BlackCentaur_Water",
+      "BBW_BlackCentaur_Leaf",
+      "BBW_BlackCentaur_Electricity",
+      "BBW_BlackCentaur_Ice",
+      "BBW_BlackCentaur_Earth",
+      "BBW_BlackCentaur_Dragon",
+      "BBW_BlackCentaur_Normal"
+    ],
+    "BlackGriffon": [
+      "BBW_BlackGriffon_Fire",
+      "BBW_BlackGriffon_Water",
+      "BBW_BlackGriffon_Leaf",
+      "BBW_BlackGriffon_Electricity",
+      "BBW_BlackGriffon_Ice",
+      "BBW_BlackGriffon_Earth",
+      "BBW_BlackGriffon_Dragon",
+      "BBW_BlackGriffon_Normal"
+    ],
+    "BlackMetalDragon": [
+      "BBW_BlackMetalDragon_Fire",
+      "BBW_BlackMetalDragon_Water",
+      "BBW_BlackMetalDragon_Leaf",
+      "BBW_BlackMetalDragon_Electricity",
+      "BBW_BlackMetalDragon_Ice",
+      "BBW_BlackMetalDragon_Earth",
+      "BBW_BlackMetalDragon_Dark",
+      "BBW_BlackMetalDragon_Normal"
+    ],
+    "BlackPuppy": [
+      "BBW_BlackPuppy_Fire",
+      "BBW_BlackPuppy_Water",
+      "BBW_BlackPuppy_Leaf",
+      "BBW_BlackPuppy_Electricity",
+      "BBW_BlackPuppy_Ice",
+      "BBW_BlackPuppy_Earth",
+      "BBW_BlackPuppy_Dragon",
+      "BBW_BlackPuppy_Normal"
+    ],
+    "BlueDragon": [
+      "BBW_BlueDragon_Fire",
+      "BBW_BlueDragon_Leaf",
+      "BBW_BlueDragon_Electricity",
+      "BBW_BlueDragon_Ice",
+      "BBW_BlueDragon_Earth",
+      "BBW_BlueDragon_Dragon",
+      "BBW_BlueDragon_Dark",
+      "BBW_BlueDragon_Normal"
+    ],
+    "BluePlatypus": [
+      "BBW_BluePlatypus_Fire",
+      "BBW_BluePlatypus_Leaf",
+      "BBW_BluePlatypus_Electricity",
+      "BBW_BluePlatypus_Ice",
+      "BBW_BluePlatypus_Earth",
+      "BBW_BluePlatypus_Dragon",
+      "BBW_BluePlatypus_Dark",
+      "BBW_BluePlatypus_Normal"
+    ],
+    "BlueSkyDragon": [
+      "BBW_BlueSkyDragon_Fire",
+      "BBW_BlueSkyDragon_Water",
+      "BBW_BlueSkyDragon_Leaf",
+      "BBW_BlueSkyDragon_Electricity",
+      "BBW_BlueSkyDragon_Ice",
+      "BBW_BlueSkyDragon_Earth",
+      "BBW_BlueSkyDragon_Dark",
+      "BBW_BlueSkyDragon_Normal"
+    ],
+    "BlueThunderHorse": [
+      "BBW_BlueThunderHorse_Fire",
+      "BBW_BlueThunderHorse_Water",
+      "BBW_BlueThunderHorse_Leaf",
+      "BBW_BlueThunderHorse_Ice",
+      "BBW_BlueThunderHorse_Earth",
+      "BBW_BlueThunderHorse_Dragon",
+      "BBW_BlueThunderHorse_Dark",
+      "BBW_BlueThunderHorse_Normal"
+    ],
+    "BlueberryFairy": [
+      "BBW_BlueberryFairy_Fire",
+      "BBW_BlueberryFairy_Water",
+      "BBW_BlueberryFairy_Electricity",
+      "BBW_BlueberryFairy_Ice",
+      "BBW_BlueberryFairy_Earth",
+      "BBW_BlueberryFairy_Dragon",
+      "BBW_BlueberryFairy_Dark",
+      "BBW_BlueberryFairy_Normal"
+    ],
+    "Boar": [
+      "BBW_Boar_Fire",
+      "BBW_Boar_Water",
+      "BBW_Boar_Leaf",
+      "BBW_Boar_Electricity",
+      "BBW_Boar_Ice",
+      "BBW_Boar_Dragon",
+      "BBW_Boar_Dark",
+      "BBW_Boar_Normal"
+    ],
+    "BrownRabbit": [
+      "BBW_BrownRabbit_Fire",
+      "BBW_BrownRabbit_Water",
+      "BBW_BrownRabbit_Leaf",
+      "BBW_BrownRabbit_Electricity",
+      "BBW_BrownRabbit_Ice",
+      "BBW_BrownRabbit_Dragon",
+      "BBW_BrownRabbit_Dark",
+      "BBW_BrownRabbit_Normal"
+    ],
+    "CactusDoll": [
+      "BBW_CactusDoll_Fire",
+      "BBW_CactusDoll_Water",
+      "BBW_CactusDoll_Electricity",
+      "BBW_CactusDoll_Ice",
+      "BBW_CactusDoll_Earth",
+      "BBW_CactusDoll_Dragon",
+      "BBW_CactusDoll_Dark",
+      "BBW_CactusDoll_Normal"
+    ],
+    "CandleGhost": [
+      "BBW_CandleGhost_Fire",
+      "BBW_CandleGhost_Water",
+      "BBW_CandleGhost_Leaf",
+      "BBW_CandleGhost_Electricity",
+      "BBW_CandleGhost_Ice",
+      "BBW_CandleGhost_Earth",
+      "BBW_CandleGhost_Dragon",
+      "BBW_CandleGhost_Normal"
+    ],
+    "CaptainPenguin": [
+      "BBW_CaptainPenguin_Fire",
+      "BBW_CaptainPenguin_Leaf",
+      "BBW_CaptainPenguin_Electricity",
+      "BBW_CaptainPenguin_Ice",
+      "BBW_CaptainPenguin_Earth",
+      "BBW_CaptainPenguin_Dragon",
+      "BBW_CaptainPenguin_Dark",
+      "BBW_CaptainPenguin_Normal"
+    ],
+    "Carbunclo": [
+      "BBW_Carbunclo_Fire",
+      "BBW_Carbunclo_Water",
+      "BBW_Carbunclo_Electricity",
+      "BBW_Carbunclo_Ice",
+      "BBW_Carbunclo_Earth",
+      "BBW_Carbunclo_Dragon",
+      "BBW_Carbunclo_Dark",
+      "BBW_Carbunclo_Normal"
+    ],
+    "CatBat": [
+      "BBW_CatBat_Fire",
+      "BBW_CatBat_Water",
+      "BBW_CatBat_Leaf",
+      "BBW_CatBat_Electricity",
+      "BBW_CatBat_Ice",
+      "BBW_CatBat_Earth",
+      "BBW_CatBat_Dragon",
+      "BBW_CatBat_Normal"
+    ],
+    "CatMage": [
+      "BBW_CatMage_Fire",
+      "BBW_CatMage_Water",
+      "BBW_CatMage_Leaf",
+      "BBW_CatMage_Electricity",
+      "BBW_CatMage_Ice",
+      "BBW_CatMage_Earth",
+      "BBW_CatMage_Dragon",
+      "BBW_CatMage_Normal"
+    ],
+    "CatVampire": [
+      "BBW_CatVampire_Fire",
+      "BBW_CatVampire_Water",
+      "BBW_CatVampire_Leaf",
+      "BBW_CatVampire_Electricity",
+      "BBW_CatVampire_Ice",
+      "BBW_CatVampire_Earth",
+      "BBW_CatVampire_Dragon",
+      "BBW_CatVampire_Normal"
+    ],
+    "ChickenPal": [
+      "BBW_ChickenPal_Fire",
+      "BBW_ChickenPal_Water",
+      "BBW_ChickenPal_Leaf",
+      "BBW_ChickenPal_Electricity",
+      "BBW_ChickenPal_Ice",
+      "BBW_ChickenPal_Earth",
+      "BBW_ChickenPal_Dragon",
+      "BBW_ChickenPal_Dark"
+    ],
+    "ClioneTwins": [
+      "BBW_ClioneTwins_Fire",
+      "BBW_ClioneTwins_Leaf",
+      "BBW_ClioneTwins_Electricity",
+      "BBW_ClioneTwins_Ice",
+      "BBW_ClioneTwins_Earth",
+      "BBW_ClioneTwins_Dragon",
+      "BBW_ClioneTwins_Dark",
+      "BBW_ClioneTwins_Normal"
+    ],
+    "CloverFairy": [
+      "BBW_CloverFairy_Fire",
+      "BBW_CloverFairy_Water",
+      "BBW_CloverFairy_Electricity",
+      "BBW_CloverFairy_Ice",
+      "BBW_CloverFairy_Earth",
+      "BBW_CloverFairy_Dragon",
+      "BBW_CloverFairy_Dark",
+      "BBW_CloverFairy_Normal"
+    ],
+    "ClownRabbit": [
+      "BBW_ClownRabbit_Water",
+      "BBW_ClownRabbit_Leaf",
+      "BBW_ClownRabbit_Electricity",
+      "BBW_ClownRabbit_Ice",
+      "BBW_ClownRabbit_Earth",
+      "BBW_ClownRabbit_Dragon",
+      "BBW_ClownRabbit_Dark",
+      "BBW_ClownRabbit_Normal"
+    ],
+    "ColorfulBird": [
+      "BBW_ColorfulBird_Fire",
+      "BBW_ColorfulBird_Water",
+      "BBW_ColorfulBird_Leaf",
+      "BBW_ColorfulBird_Electricity",
+      "BBW_ColorfulBird_Ice",
+      "BBW_ColorfulBird_Earth",
+      "BBW_ColorfulBird_Dragon",
+      "BBW_ColorfulBird_Dark"
+    ],
+    "CowPal": [
+      "BBW_CowPal_Fire",
+      "BBW_CowPal_Water",
+      "BBW_CowPal_Leaf",
+      "BBW_CowPal_Electricity",
+      "BBW_CowPal_Ice",
+      "BBW_CowPal_Earth",
+      "BBW_CowPal_Dragon",
+      "BBW_CowPal_Dark"
+    ],
+    "CubeTurtle": [
+      "BBW_CubeTurtle_Fire",
+      "BBW_CubeTurtle_Water",
+      "BBW_CubeTurtle_Leaf",
+      "BBW_CubeTurtle_Electricity",
+      "BBW_CubeTurtle_Ice",
+      "BBW_CubeTurtle_Dragon",
+      "BBW_CubeTurtle_Dark",
+      "BBW_CubeTurtle_Normal"
+    ],
+    "CuteButterfly": [
+      "BBW_CuteButterfly_Fire",
+      "BBW_CuteButterfly_Water",
+      "BBW_CuteButterfly_Electricity",
+      "BBW_CuteButterfly_Ice",
+      "BBW_CuteButterfly_Earth",
+      "BBW_CuteButterfly_Dragon",
+      "BBW_CuteButterfly_Dark",
+      "BBW_CuteButterfly_Normal"
+    ],
+    "CuteFox": [
+      "BBW_CuteFox_Fire",
+      "BBW_CuteFox_Water",
+      "BBW_CuteFox_Leaf",
+      "BBW_CuteFox_Electricity",
+      "BBW_CuteFox_Ice",
+      "BBW_CuteFox_Earth",
+      "BBW_CuteFox_Dragon",
+      "BBW_CuteFox_Dark"
+    ],
+    "CuteMole": [
+      "BBW_CuteMole_Fire",
+      "BBW_CuteMole_Water",
+      "BBW_CuteMole_Leaf",
+      "BBW_CuteMole_Electricity",
+      "BBW_CuteMole_Ice",
+      "BBW_CuteMole_Dragon",
+      "BBW_CuteMole_Dark",
+      "BBW_CuteMole_Normal"
+    ],
+    "DandelionGirl": [
+      "BBW_DandelionGirl_Fire",
+      "BBW_DandelionGirl_Water",
+      "BBW_DandelionGirl_Electricity",
+      "BBW_DandelionGirl_Ice",
+      "BBW_DandelionGirl_Earth",
+      "BBW_DandelionGirl_Dragon",
+      "BBW_DandelionGirl_Dark",
+      "BBW_DandelionGirl_Normal"
+    ],
+    "DarkAlien": [
+      "BBW_DarkAlien_Fire",
+      "BBW_DarkAlien_Water",
+      "BBW_DarkAlien_Leaf",
+      "BBW_DarkAlien_Electricity",
+      "BBW_DarkAlien_Ice",
+      "BBW_DarkAlien_Earth",
+      "BBW_DarkAlien_Dragon",
+      "BBW_DarkAlien_Normal"
+    ],
+    "DarkCrow": [
+      "BBW_DarkCrow_Fire",
+      "BBW_DarkCrow_Water",
+      "BBW_DarkCrow_Leaf",
+      "BBW_DarkCrow_Electricity",
+      "BBW_DarkCrow_Ice",
+      "BBW_DarkCrow_Earth",
+      "BBW_DarkCrow_Dragon",
+      "BBW_DarkCrow_Normal"
+    ],
+    "DarkFlameFox": [
+      "BBW_DarkFlameFox_Fire",
+      "BBW_DarkFlameFox_Water",
+      "BBW_DarkFlameFox_Leaf",
+      "BBW_DarkFlameFox_Electricity",
+      "BBW_DarkFlameFox_Ice",
+      "BBW_DarkFlameFox_Earth",
+      "BBW_DarkFlameFox_Dragon",
+      "BBW_DarkFlameFox_Normal"
+    ],
+    "DarkMechaDragon": [
+      "BBW_DarkMechaDragon_Fire",
+      "BBW_DarkMechaDragon_Water",
+      "BBW_DarkMechaDragon_Leaf",
+      "BBW_DarkMechaDragon_Electricity",
+      "BBW_DarkMechaDragon_Ice",
+      "BBW_DarkMechaDragon_Earth",
+      "BBW_DarkMechaDragon_Dragon",
+      "BBW_DarkMechaDragon_Normal"
+    ],
+    "DarkScorpion": [
+      "BBW_DarkScorpion_Fire",
+      "BBW_DarkScorpion_Water",
+      "BBW_DarkScorpion_Leaf",
+      "BBW_DarkScorpion_Electricity",
+      "BBW_DarkScorpion_Ice",
+      "BBW_DarkScorpion_Earth",
+      "BBW_DarkScorpion_Dragon",
+      "BBW_DarkScorpion_Normal"
+    ],
+    "Deer": [
+      "BBW_Deer_Fire",
+      "BBW_Deer_Water",
+      "BBW_Deer_Leaf",
+      "BBW_Deer_Electricity",
+      "BBW_Deer_Ice",
+      "BBW_Deer_Earth",
+      "BBW_Deer_Dragon",
+      "BBW_Deer_Dark"
+    ],
+    "DomeArmorDragon": [
+      "BBW_DomeArmorDragon_Fire",
+      "BBW_DomeArmorDragon_Water",
+      "BBW_DomeArmorDragon_Leaf",
+      "BBW_DomeArmorDragon_Electricity",
+      "BBW_DomeArmorDragon_Ice",
+      "BBW_DomeArmorDragon_Earth",
+      "BBW_DomeArmorDragon_Dark",
+      "BBW_DomeArmorDragon_Normal"
+    ],
+    "DreamDemon": [
+      "BBW_DreamDemon_Fire",
+      "BBW_DreamDemon_Water",
+      "BBW_DreamDemon_Leaf",
+      "BBW_DreamDemon_Electricity",
+      "BBW_DreamDemon_Ice",
+      "BBW_DreamDemon_Earth",
+      "BBW_DreamDemon_Dragon",
+      "BBW_DreamDemon_Normal"
+    ],
+    "DrillGame": [
+      "BBW_DrillGame_Fire",
+      "BBW_DrillGame_Water",
+      "BBW_DrillGame_Leaf",
+      "BBW_DrillGame_Electricity",
+      "BBW_DrillGame_Ice",
+      "BBW_DrillGame_Dragon",
+      "BBW_DrillGame_Dark",
+      "BBW_DrillGame_Normal"
+    ],
+    "Eagle": [
+      "BBW_Eagle_Fire",
+      "BBW_Eagle_Water",
+      "BBW_Eagle_Leaf",
+      "BBW_Eagle_Electricity",
+      "BBW_Eagle_Ice",
+      "BBW_Eagle_Earth",
+      "BBW_Eagle_Dragon",
+      "BBW_Eagle_Dark"
+    ],
+    "ElecCat": [
+      "BBW_ElecCat_Fire",
+      "BBW_ElecCat_Water",
+      "BBW_ElecCat_Leaf",
+      "BBW_ElecCat_Ice",
+      "BBW_ElecCat_Earth",
+      "BBW_ElecCat_Dragon",
+      "BBW_ElecCat_Dark",
+      "BBW_ElecCat_Normal"
+    ],
+    "ElecLizard": [
+      "BBW_ElecLizard_Fire",
+      "BBW_ElecLizard_Water",
+      "BBW_ElecLizard_Leaf",
+      "BBW_ElecLizard_Ice",
+      "BBW_ElecLizard_Earth",
+      "BBW_ElecLizard_Dragon",
+      "BBW_ElecLizard_Dark",
+      "BBW_ElecLizard_Normal"
+    ],
+    "ElecPanda": [
+      "BBW_ElecPanda_Fire",
+      "BBW_ElecPanda_Water",
+      "BBW_ElecPanda_Leaf",
+      "BBW_ElecPanda_Ice",
+      "BBW_ElecPanda_Earth",
+      "BBW_ElecPanda_Dragon",
+      "BBW_ElecPanda_Dark",
+      "BBW_ElecPanda_Normal"
+    ],
+    "ElecPomeranian": [
+      "BBW_ElecPomeranian_Fire",
+      "BBW_ElecPomeranian_Water",
+      "BBW_ElecPomeranian_Leaf",
+      "BBW_ElecPomeranian_Ice",
+      "BBW_ElecPomeranian_Earth",
+      "BBW_ElecPomeranian_Dragon",
+      "BBW_ElecPomeranian_Dark",
+      "BBW_ElecPomeranian_Normal"
+    ],
+    "ElecSnail": [
+      "BBW_ElecSnail_Fire",
+      "BBW_ElecSnail_Water",
+      "BBW_ElecSnail_Leaf",
+      "BBW_ElecSnail_Ice",
+      "BBW_ElecSnail_Earth",
+      "BBW_ElecSnail_Dragon",
+      "BBW_ElecSnail_Dark",
+      "BBW_ElecSnail_Normal"
+    ],
+    "FairyDragon": [
+      "BBW_FairyDragon_Fire",
+      "BBW_FairyDragon_Water",
+      "BBW_FairyDragon_Leaf",
+      "BBW_FairyDragon_Electricity",
+      "BBW_FairyDragon_Ice",
+      "BBW_FairyDragon_Earth",
+      "BBW_FairyDragon_Dark",
+      "BBW_FairyDragon_Normal"
+    ],
+    "FeatherOstrich": [
+      "BBW_FeatherOstrich_Fire",
+      "BBW_FeatherOstrich_Water",
+      "BBW_FeatherOstrich_Leaf",
+      "BBW_FeatherOstrich_Electricity",
+      "BBW_FeatherOstrich_Ice",
+      "BBW_FeatherOstrich_Dragon",
+      "BBW_FeatherOstrich_Dark",
+      "BBW_FeatherOstrich_Normal"
+    ],
+    "FengyunDeeper": [
+      "BBW_FengyunDeeper_Fire",
+      "BBW_FengyunDeeper_Water",
+      "BBW_FengyunDeeper_Leaf",
+      "BBW_FengyunDeeper_Electricity",
+      "BBW_FengyunDeeper_Ice",
+      "BBW_FengyunDeeper_Earth",
+      "BBW_FengyunDeeper_Dragon",
+      "BBW_FengyunDeeper_Dark"
+    ],
+    "FireKirin": [
+      "BBW_FireKirin_Water",
+      "BBW_FireKirin_Leaf",
+      "BBW_FireKirin_Electricity",
+      "BBW_FireKirin_Ice",
+      "BBW_FireKirin_Earth",
+      "BBW_FireKirin_Dragon",
+      "BBW_FireKirin_Dark",
+      "BBW_FireKirin_Normal"
+    ],
+    "FlameBambi": [
+      "BBW_FlameBambi_Water",
+      "BBW_FlameBambi_Leaf",
+      "BBW_FlameBambi_Electricity",
+      "BBW_FlameBambi_Ice",
+      "BBW_FlameBambi_Earth",
+      "BBW_FlameBambi_Dragon",
+      "BBW_FlameBambi_Dark",
+      "BBW_FlameBambi_Normal"
+    ],
+    "FlameBuffalo": [
+      "BBW_FlameBuffalo_Water",
+      "BBW_FlameBuffalo_Leaf",
+      "BBW_FlameBuffalo_Electricity",
+      "BBW_FlameBuffalo_Ice",
+      "BBW_FlameBuffalo_Earth",
+      "BBW_FlameBuffalo_Dragon",
+      "BBW_FlameBuffalo_Dark",
+      "BBW_FlameBuffalo_Normal"
+    ],
+    "FlowerDinosaur": [
+      "BBW_FlowerDinosaur_Fire",
+      "BBW_FlowerDinosaur_Water",
+      "BBW_FlowerDinosaur_Electricity",
+      "BBW_FlowerDinosaur_Ice",
+      "BBW_FlowerDinosaur_Earth",
+      "BBW_FlowerDinosaur_Dragon",
+      "BBW_FlowerDinosaur_Dark",
+      "BBW_FlowerDinosaur_Normal"
+    ],
+    "FlowerDoll": [
+      "BBW_FlowerDoll_Fire",
+      "BBW_FlowerDoll_Water",
+      "BBW_FlowerDoll_Electricity",
+      "BBW_FlowerDoll_Ice",
+      "BBW_FlowerDoll_Earth",
+      "BBW_FlowerDoll_Dragon",
+      "BBW_FlowerDoll_Dark",
+      "BBW_FlowerDoll_Normal"
+    ],
+    "FlowerPrince": [
+      "BBW_FlowerPrince_Fire",
+      "BBW_FlowerPrince_Water",
+      "BBW_FlowerPrince_Electricity",
+      "BBW_FlowerPrince_Ice",
+      "BBW_FlowerPrince_Earth",
+      "BBW_FlowerPrince_Dragon",
+      "BBW_FlowerPrince_Dark",
+      "BBW_FlowerPrince_Normal"
+    ],
+    "FlowerRabbit": [
+      "BBW_FlowerRabbit_Fire",
+      "BBW_FlowerRabbit_Water",
+      "BBW_FlowerRabbit_Electricity",
+      "BBW_FlowerRabbit_Ice",
+      "BBW_FlowerRabbit_Earth",
+      "BBW_FlowerRabbit_Dragon",
+      "BBW_FlowerRabbit_Dark",
+      "BBW_FlowerRabbit_Normal"
+    ],
+    "FluffyBird": [
+      "BBW_FluffyBird_Fire",
+      "BBW_FluffyBird_Water",
+      "BBW_FluffyBird_Leaf",
+      "BBW_FluffyBird_Electricity",
+      "BBW_FluffyBird_Earth",
+      "BBW_FluffyBird_Dragon",
+      "BBW_FluffyBird_Dark",
+      "BBW_FluffyBird_Normal"
+    ],
+    "FlyingManta": [
+      "BBW_FlyingManta_Fire",
+      "BBW_FlyingManta_Leaf",
+      "BBW_FlyingManta_Electricity",
+      "BBW_FlyingManta_Ice",
+      "BBW_FlyingManta_Earth",
+      "BBW_FlyingManta_Dragon",
+      "BBW_FlyingManta_Dark",
+      "BBW_FlyingManta_Normal"
+    ],
+    "FoxExorcist": [
+      "BBW_FoxExorcist_Water",
+      "BBW_FoxExorcist_Leaf",
+      "BBW_FoxExorcist_Electricity",
+      "BBW_FoxExorcist_Ice",
+      "BBW_FoxExorcist_Earth",
+      "BBW_FoxExorcist_Dragon",
+      "BBW_FoxExorcist_Dark",
+      "BBW_FoxExorcist_Normal"
+    ],
+    "FoxMage": [
+      "BBW_FoxMage_Water",
+      "BBW_FoxMage_Leaf",
+      "BBW_FoxMage_Electricity",
+      "BBW_FoxMage_Ice",
+      "BBW_FoxMage_Earth",
+      "BBW_FoxMage_Dragon",
+      "BBW_FoxMage_Dark",
+      "BBW_FoxMage_Normal"
+    ],
+    "Ganesha": [
+      "BBW_Ganesha_Fire",
+      "BBW_Ganesha_Leaf",
+      "BBW_Ganesha_Electricity",
+      "BBW_Ganesha_Ice",
+      "BBW_Ganesha_Earth",
+      "BBW_Ganesha_Dragon",
+      "BBW_Ganesha_Dark",
+      "BBW_Ganesha_Normal"
+    ],
+    "Garm": [
+      "BBW_Garm_Fire",
+      "BBW_Garm_Water",
+      "BBW_Garm_Leaf",
+      "BBW_Garm_Electricity",
+      "BBW_Garm_Ice",
+      "BBW_Garm_Earth",
+      "BBW_Garm_Dragon",
+      "BBW_Garm_Dark"
+    ],
+    "GhostAnglerfish": [
+      "BBW_GhostAnglerfish_Fire",
+      "BBW_GhostAnglerfish_Water",
+      "BBW_GhostAnglerfish_Leaf",
+      "BBW_GhostAnglerfish_Electricity",
+      "BBW_GhostAnglerfish_Ice",
+      "BBW_GhostAnglerfish_Earth",
+      "BBW_GhostAnglerfish_Dragon",
+      "BBW_GhostAnglerfish_Normal"
+    ],
+    "GhostBeast": [
+      "BBW_GhostBeast_Fire",
+      "BBW_GhostBeast_Water",
+      "BBW_GhostBeast_Leaf",
+      "BBW_GhostBeast_Electricity",
+      "BBW_GhostBeast_Ice",
+      "BBW_GhostBeast_Earth",
+      "BBW_GhostBeast_Dragon",
+      "BBW_GhostBeast_Normal"
+    ],
+    "GhostBlackCat": [
+      "BBW_GhostBlackCat_Fire",
+      "BBW_GhostBlackCat_Water",
+      "BBW_GhostBlackCat_Leaf",
+      "BBW_GhostBlackCat_Electricity",
+      "BBW_GhostBlackCat_Ice",
+      "BBW_GhostBlackCat_Earth",
+      "BBW_GhostBlackCat_Dragon",
+      "BBW_GhostBlackCat_Normal"
+    ],
+    "GhostDragon": [
+      "BBW_GhostDragon_Fire",
+      "BBW_GhostDragon_Water",
+      "BBW_GhostDragon_Leaf",
+      "BBW_GhostDragon_Electricity",
+      "BBW_GhostDragon_Ice",
+      "BBW_GhostDragon_Earth",
+      "BBW_GhostDragon_Dark",
+      "BBW_GhostDragon_Normal"
+    ],
+    "GhostRabbit": [
+      "BBW_GhostRabbit_Fire",
+      "BBW_GhostRabbit_Water",
+      "BBW_GhostRabbit_Leaf",
+      "BBW_GhostRabbit_Electricity",
+      "BBW_GhostRabbit_Ice",
+      "BBW_GhostRabbit_Earth",
+      "BBW_GhostRabbit_Dragon",
+      "BBW_GhostRabbit_Normal"
+    ],
+    "GoldenHorse": [
+      "BBW_GoldenHorse_Fire",
+      "BBW_GoldenHorse_Water",
+      "BBW_GoldenHorse_Leaf",
+      "BBW_GoldenHorse_Electricity",
+      "BBW_GoldenHorse_Ice",
+      "BBW_GoldenHorse_Dragon",
+      "BBW_GoldenHorse_Dark",
+      "BBW_GoldenHorse_Normal"
+    ],
+    "Gorilla": [
+      "BBW_Gorilla_Fire",
+      "BBW_Gorilla_Water",
+      "BBW_Gorilla_Leaf",
+      "BBW_Gorilla_Electricity",
+      "BBW_Gorilla_Ice",
+      "BBW_Gorilla_Earth",
+      "BBW_Gorilla_Dragon",
+      "BBW_Gorilla_Dark"
+    ],
+    "GrassGolem": [
+      "BBW_GrassGolem_Fire",
+      "BBW_GrassGolem_Water",
+      "BBW_GrassGolem_Leaf",
+      "BBW_GrassGolem_Electricity",
+      "BBW_GrassGolem_Ice",
+      "BBW_GrassGolem_Dragon",
+      "BBW_GrassGolem_Dark",
+      "BBW_GrassGolem_Normal"
+    ],
+    "GrassMammoth": [
+      "BBW_GrassMammoth_Fire",
+      "BBW_GrassMammoth_Water",
+      "BBW_GrassMammoth_Electricity",
+      "BBW_GrassMammoth_Ice",
+      "BBW_GrassMammoth_Earth",
+      "BBW_GrassMammoth_Dragon",
+      "BBW_GrassMammoth_Dark",
+      "BBW_GrassMammoth_Normal"
+    ],
+    "GrassMinotaur": [
+      "BBW_GrassMinotaur_Fire",
+      "BBW_GrassMinotaur_Water",
+      "BBW_GrassMinotaur_Electricity",
+      "BBW_GrassMinotaur_Ice",
+      "BBW_GrassMinotaur_Earth",
+      "BBW_GrassMinotaur_Dragon",
+      "BBW_GrassMinotaur_Dark",
+      "BBW_GrassMinotaur_Normal"
+    ],
+    "GrassPanda": [
+      "BBW_GrassPanda_Fire",
+      "BBW_GrassPanda_Water",
+      "BBW_GrassPanda_Electricity",
+      "BBW_GrassPanda_Ice",
+      "BBW_GrassPanda_Earth",
+      "BBW_GrassPanda_Dragon",
+      "BBW_GrassPanda_Dark",
+      "BBW_GrassPanda_Normal"
+    ],
+    "GrassRabbitMan": [
+      "BBW_GrassRabbitMan_Fire",
+      "BBW_GrassRabbitMan_Water",
+      "BBW_GrassRabbitMan_Electricity",
+      "BBW_GrassRabbitMan_Ice",
+      "BBW_GrassRabbitMan_Earth",
+      "BBW_GrassRabbitMan_Dragon",
+      "BBW_GrassRabbitMan_Dark",
+      "BBW_GrassRabbitMan_Normal"
+    ],
+    "GrimGirl": [
+      "BBW_GrimGirl_Fire",
+      "BBW_GrimGirl_Water",
+      "BBW_GrimGirl_Leaf",
+      "BBW_GrimGirl_Electricity",
+      "BBW_GrimGirl_Ice",
+      "BBW_GrimGirl_Earth",
+      "BBW_GrimGirl_Dragon",
+      "BBW_GrimGirl_Normal"
+    ],
+    "GuardianDog": [
+      "BBW_GuardianDog_Fire",
+      "BBW_GuardianDog_Water",
+      "BBW_GuardianDog_Leaf",
+      "BBW_GuardianDog_Electricity",
+      "BBW_GuardianDog_Ice",
+      "BBW_GuardianDog_Earth",
+      "BBW_GuardianDog_Dragon",
+      "BBW_GuardianDog_Dark"
+    ],
+    "HadesBird": [
+      "BBW_HadesBird_Fire",
+      "BBW_HadesBird_Water",
+      "BBW_HadesBird_Leaf",
+      "BBW_HadesBird_Electricity",
+      "BBW_HadesBird_Ice",
+      "BBW_HadesBird_Earth",
+      "BBW_HadesBird_Dragon",
+      "BBW_HadesBird_Normal"
+    ],
+    "HawkBird": [
+      "BBW_HawkBird_Fire",
+      "BBW_HawkBird_Water",
+      "BBW_HawkBird_Leaf",
+      "BBW_HawkBird_Electricity",
+      "BBW_HawkBird_Ice",
+      "BBW_HawkBird_Earth",
+      "BBW_HawkBird_Dragon",
+      "BBW_HawkBird_Dark"
+    ],
+    "Hedgehog": [
+      "BBW_Hedgehog_Fire",
+      "BBW_Hedgehog_Water",
+      "BBW_Hedgehog_Leaf",
+      "BBW_Hedgehog_Ice",
+      "BBW_Hedgehog_Earth",
+      "BBW_Hedgehog_Dragon",
+      "BBW_Hedgehog_Dark",
+      "BBW_Hedgehog_Normal"
+    ],
+    "HerculesBeetle": [
+      "BBW_HerculesBeetle_Fire",
+      "BBW_HerculesBeetle_Water",
+      "BBW_HerculesBeetle_Leaf",
+      "BBW_HerculesBeetle_Electricity",
+      "BBW_HerculesBeetle_Ice",
+      "BBW_HerculesBeetle_Dragon",
+      "BBW_HerculesBeetle_Dark",
+      "BBW_HerculesBeetle_Normal"
+    ],
+    "HoodGhost": [
+      "BBW_HoodGhost_Fire",
+      "BBW_HoodGhost_Water",
+      "BBW_HoodGhost_Leaf",
+      "BBW_HoodGhost_Electricity",
+      "BBW_HoodGhost_Ice",
+      "BBW_HoodGhost_Earth",
+      "BBW_HoodGhost_Dragon",
+      "BBW_HoodGhost_Normal"
+    ],
+    "Horus": [
+      "BBW_Horus_Water",
+      "BBW_Horus_Leaf",
+      "BBW_Horus_Electricity",
+      "BBW_Horus_Ice",
+      "BBW_Horus_Earth",
+      "BBW_Horus_Dragon",
+      "BBW_Horus_Dark",
+      "BBW_Horus_Normal"
+    ],
+    "IceCrocodile": [
+      "BBW_IceCrocodile_Fire",
+      "BBW_IceCrocodile_Water",
+      "BBW_IceCrocodile_Leaf",
+      "BBW_IceCrocodile_Electricity",
+      "BBW_IceCrocodile_Earth",
+      "BBW_IceCrocodile_Dragon",
+      "BBW_IceCrocodile_Dark",
+      "BBW_IceCrocodile_Normal"
+    ],
+    "IceDeer": [
+      "BBW_IceDeer_Fire",
+      "BBW_IceDeer_Water",
+      "BBW_IceDeer_Leaf",
+      "BBW_IceDeer_Electricity",
+      "BBW_IceDeer_Earth",
+      "BBW_IceDeer_Dragon",
+      "BBW_IceDeer_Dark",
+      "BBW_IceDeer_Normal"
+    ],
+    "IceFox": [
+      "BBW_IceFox_Fire",
+      "BBW_IceFox_Water",
+      "BBW_IceFox_Leaf",
+      "BBW_IceFox_Electricity",
+      "BBW_IceFox_Earth",
+      "BBW_IceFox_Dragon",
+      "BBW_IceFox_Dark",
+      "BBW_IceFox_Normal"
+    ],
+    "IceHorse": [
+      "BBW_IceHorse_Fire",
+      "BBW_IceHorse_Water",
+      "BBW_IceHorse_Leaf",
+      "BBW_IceHorse_Electricity",
+      "BBW_IceHorse_Earth",
+      "BBW_IceHorse_Dragon",
+      "BBW_IceHorse_Dark",
+      "BBW_IceHorse_Normal"
+    ],
+    "IceNarwhal": [
+      "BBW_IceNarwhal_Fire",
+      "BBW_IceNarwhal_Water",
+      "BBW_IceNarwhal_Leaf",
+      "BBW_IceNarwhal_Electricity",
+      "BBW_IceNarwhal_Earth",
+      "BBW_IceNarwhal_Dragon",
+      "BBW_IceNarwhal_Dark",
+      "BBW_IceNarwhal_Normal"
+    ],
+    "IceSeal": [
+      "BBW_IceSeal_Fire",
+      "BBW_IceSeal_Water",
+      "BBW_IceSeal_Leaf",
+      "BBW_IceSeal_Electricity",
+      "BBW_IceSeal_Earth",
+      "BBW_IceSeal_Dragon",
+      "BBW_IceSeal_Dark",
+      "BBW_IceSeal_Normal"
+    ],
+    "IceWitch": [
+      "BBW_IceWitch_Fire",
+      "BBW_IceWitch_Water",
+      "BBW_IceWitch_Leaf",
+      "BBW_IceWitch_Electricity",
+      "BBW_IceWitch_Earth",
+      "BBW_IceWitch_Dragon",
+      "BBW_IceWitch_Dark",
+      "BBW_IceWitch_Normal"
+    ],
+    "JellyfishFairy": [
+      "BBW_JellyfishFairy_Fire",
+      "BBW_JellyfishFairy_Leaf",
+      "BBW_JellyfishFairy_Electricity",
+      "BBW_JellyfishFairy_Ice",
+      "BBW_JellyfishFairy_Earth",
+      "BBW_JellyfishFairy_Dragon",
+      "BBW_JellyfishFairy_Dark",
+      "BBW_JellyfishFairy_Normal"
+    ],
+    "JellyfishGhost": [
+      "BBW_JellyfishGhost_Fire",
+      "BBW_JellyfishGhost_Leaf",
+      "BBW_JellyfishGhost_Electricity",
+      "BBW_JellyfishGhost_Ice",
+      "BBW_JellyfishGhost_Earth",
+      "BBW_JellyfishGhost_Dragon",
+      "BBW_JellyfishGhost_Dark",
+      "BBW_JellyfishGhost_Normal"
+    ],
+    "JetDragon": [
+      "BBW_JetDragon_Fire",
+      "BBW_JetDragon_Water",
+      "BBW_JetDragon_Leaf",
+      "BBW_JetDragon_Electricity",
+      "BBW_JetDragon_Ice",
+      "BBW_JetDragon_Earth",
+      "BBW_JetDragon_Dark",
+      "BBW_JetDragon_Normal"
+    ],
+    "KabukiMan": [
+      "BBW_KabukiMan_Water",
+      "BBW_KabukiMan_Leaf",
+      "BBW_KabukiMan_Electricity",
+      "BBW_KabukiMan_Ice",
+      "BBW_KabukiMan_Earth",
+      "BBW_KabukiMan_Dragon",
+      "BBW_KabukiMan_Dark",
+      "BBW_KabukiMan_Normal"
+    ],
+    "Kelpie": [
+      "BBW_Kelpie_Fire",
+      "BBW_Kelpie_Leaf",
+      "BBW_Kelpie_Electricity",
+      "BBW_Kelpie_Ice",
+      "BBW_Kelpie_Earth",
+      "BBW_Kelpie_Dragon",
+      "BBW_Kelpie_Dark",
+      "BBW_Kelpie_Normal"
+    ],
+    "KendoFrog": [
+      "BBW_KendoFrog_Fire",
+      "BBW_KendoFrog_Leaf",
+      "BBW_KendoFrog_Electricity",
+      "BBW_KendoFrog_Ice",
+      "BBW_KendoFrog_Earth",
+      "BBW_KendoFrog_Dragon",
+      "BBW_KendoFrog_Dark",
+      "BBW_KendoFrog_Normal"
+    ],
+    "KingAlpaca": [
+      "BBW_KingAlpaca_Fire",
+      "BBW_KingAlpaca_Water",
+      "BBW_KingAlpaca_Leaf",
+      "BBW_KingAlpaca_Electricity",
+      "BBW_KingAlpaca_Ice",
+      "BBW_KingAlpaca_Earth",
+      "BBW_KingAlpaca_Dragon",
+      "BBW_KingAlpaca_Dark"
+    ],
+    "KingBahamut": [
+      "BBW_KingBahamut_Water",
+      "BBW_KingBahamut_Leaf",
+      "BBW_KingBahamut_Electricity",
+      "BBW_KingBahamut_Ice",
+      "BBW_KingBahamut_Earth",
+      "BBW_KingBahamut_Dragon",
+      "BBW_KingBahamut_Dark",
+      "BBW_KingBahamut_Normal"
+    ],
+    "KingSunfish": [
+      "BBW_KingSunfish_Fire",
+      "BBW_KingSunfish_Leaf",
+      "BBW_KingSunfish_Electricity",
+      "BBW_KingSunfish_Ice",
+      "BBW_KingSunfish_Earth",
+      "BBW_KingSunfish_Dragon",
+      "BBW_KingSunfish_Dark",
+      "BBW_KingSunfish_Normal"
+    ],
+    "KingWhale": [
+      "BBW_KingWhale_Fire",
+      "BBW_KingWhale_Leaf",
+      "BBW_KingWhale_Electricity",
+      "BBW_KingWhale_Ice",
+      "BBW_KingWhale_Earth",
+      "BBW_KingWhale_Dragon",
+      "BBW_KingWhale_Dark",
+      "BBW_KingWhale_Normal"
+    ],
+    "Kirin": [
+      "BBW_Kirin_Fire",
+      "BBW_Kirin_Water",
+      "BBW_Kirin_Leaf",
+      "BBW_Kirin_Ice",
+      "BBW_Kirin_Earth",
+      "BBW_Kirin_Dragon",
+      "BBW_Kirin_Dark",
+      "BBW_Kirin_Normal"
+    ],
+    "Kitsunebi": [
+      "BBW_Kitsunebi_Water",
+      "BBW_Kitsunebi_Leaf",
+      "BBW_Kitsunebi_Electricity",
+      "BBW_Kitsunebi_Ice",
+      "BBW_Kitsunebi_Earth",
+      "BBW_Kitsunebi_Dragon",
+      "BBW_Kitsunebi_Dark",
+      "BBW_Kitsunebi_Normal"
+    ],
+    "LanternButler": [
+      "BBW_LanternButler_Fire",
+      "BBW_LanternButler_Water",
+      "BBW_LanternButler_Leaf",
+      "BBW_LanternButler_Electricity",
+      "BBW_LanternButler_Ice",
+      "BBW_LanternButler_Earth",
+      "BBW_LanternButler_Dragon",
+      "BBW_LanternButler_Normal"
+    ],
+    "LavaGirl": [
+      "BBW_LavaGirl_Water",
+      "BBW_LavaGirl_Leaf",
+      "BBW_LavaGirl_Electricity",
+      "BBW_LavaGirl_Ice",
+      "BBW_LavaGirl_Earth",
+      "BBW_LavaGirl_Dragon",
+      "BBW_LavaGirl_Dark",
+      "BBW_LavaGirl_Normal"
+    ],
+    "LazyCatfish": [
+      "BBW_LazyCatfish_Fire",
+      "BBW_LazyCatfish_Water",
+      "BBW_LazyCatfish_Leaf",
+      "BBW_LazyCatfish_Electricity",
+      "BBW_LazyCatfish_Ice",
+      "BBW_LazyCatfish_Dragon",
+      "BBW_LazyCatfish_Dark",
+      "BBW_LazyCatfish_Normal"
+    ],
+    "LazyDragon": [
+      "BBW_LazyDragon_Fire",
+      "BBW_LazyDragon_Water",
+      "BBW_LazyDragon_Leaf",
+      "BBW_LazyDragon_Electricity",
+      "BBW_LazyDragon_Ice",
+      "BBW_LazyDragon_Earth",
+      "BBW_LazyDragon_Dark",
+      "BBW_LazyDragon_Normal"
+    ],
+    "LeafMomonga": [
+      "BBW_LeafMomonga_Fire",
+      "BBW_LeafMomonga_Water",
+      "BBW_LeafMomonga_Electricity",
+      "BBW_LeafMomonga_Ice",
+      "BBW_LeafMomonga_Earth",
+      "BBW_LeafMomonga_Dragon",
+      "BBW_LeafMomonga_Dark",
+      "BBW_LeafMomonga_Normal"
+    ],
+    "LeafPrincess": [
+      "BBW_LeafPrincess_Fire",
+      "BBW_LeafPrincess_Water",
+      "BBW_LeafPrincess_Electricity",
+      "BBW_LeafPrincess_Ice",
+      "BBW_LeafPrincess_Earth",
+      "BBW_LeafPrincess_Dragon",
+      "BBW_LeafPrincess_Dark",
+      "BBW_LeafPrincess_Normal"
+    ],
+    "LegendDeer": [
+      "BBW_LegendDeer_Fire",
+      "BBW_LegendDeer_Water",
+      "BBW_LegendDeer_Leaf",
+      "BBW_LegendDeer_Electricity",
+      "BBW_LegendDeer_Ice",
+      "BBW_LegendDeer_Earth",
+      "BBW_LegendDeer_Dragon",
+      "BBW_LegendDeer_Dark"
+    ],
+    "LilyQueen": [
+      "BBW_LilyQueen_Fire",
+      "BBW_LilyQueen_Water",
+      "BBW_LilyQueen_Electricity",
+      "BBW_LilyQueen_Ice",
+      "BBW_LilyQueen_Earth",
+      "BBW_LilyQueen_Dragon",
+      "BBW_LilyQueen_Dark",
+      "BBW_LilyQueen_Normal"
+    ],
+    "LittleBriarRose": [
+      "BBW_LittleBriarRose_Fire",
+      "BBW_LittleBriarRose_Water",
+      "BBW_LittleBriarRose_Electricity",
+      "BBW_LittleBriarRose_Ice",
+      "BBW_LittleBriarRose_Earth",
+      "BBW_LittleBriarRose_Dragon",
+      "BBW_LittleBriarRose_Dark",
+      "BBW_LittleBriarRose_Normal"
+    ],
+    "LizardMan": [
+      "BBW_LizardMan_Fire",
+      "BBW_LizardMan_Water",
+      "BBW_LizardMan_Leaf",
+      "BBW_LizardMan_Electricity",
+      "BBW_LizardMan_Ice",
+      "BBW_LizardMan_Earth",
+      "BBW_LizardMan_Dragon",
+      "BBW_LizardMan_Normal"
+    ],
+    "LongCat": [
+      "BBW_LongCat_Fire",
+      "BBW_LongCat_Water",
+      "BBW_LongCat_Leaf",
+      "BBW_LongCat_Electricity",
+      "BBW_LongCat_Ice",
+      "BBW_LongCat_Earth",
+      "BBW_LongCat_Dragon",
+      "BBW_LongCat_Dark"
+    ],
+    "LotusDragon": [
+      "BBW_LotusDragon_Fire",
+      "BBW_LotusDragon_Water",
+      "BBW_LotusDragon_Electricity",
+      "BBW_LotusDragon_Ice",
+      "BBW_LotusDragon_Earth",
+      "BBW_LotusDragon_Dragon",
+      "BBW_LotusDragon_Dark",
+      "BBW_LotusDragon_Normal"
+    ],
+    "Manticore": [
+      "BBW_Manticore_Water",
+      "BBW_Manticore_Leaf",
+      "BBW_Manticore_Electricity",
+      "BBW_Manticore_Ice",
+      "BBW_Manticore_Earth",
+      "BBW_Manticore_Dragon",
+      "BBW_Manticore_Dark",
+      "BBW_Manticore_Normal"
+    ],
+    "MimicDog": [
+      "BBW_MimicDog_Fire",
+      "BBW_MimicDog_Water",
+      "BBW_MimicDog_Leaf",
+      "BBW_MimicDog_Electricity",
+      "BBW_MimicDog_Ice",
+      "BBW_MimicDog_Earth",
+      "BBW_MimicDog_Dragon",
+      "BBW_MimicDog_Dark"
+    ],
+    "Monkey": [
+      "BBW_Monkey_Fire",
+      "BBW_Monkey_Water",
+      "BBW_Monkey_Electricity",
+      "BBW_Monkey_Ice",
+      "BBW_Monkey_Earth",
+      "BBW_Monkey_Dragon",
+      "BBW_Monkey_Dark",
+      "BBW_Monkey_Normal"
+    ],
+    "MonochromeQueen": [
+      "BBW_MonochromeQueen_Fire",
+      "BBW_MonochromeQueen_Water",
+      "BBW_MonochromeQueen_Leaf",
+      "BBW_MonochromeQueen_Electricity",
+      "BBW_MonochromeQueen_Ice",
+      "BBW_MonochromeQueen_Earth",
+      "BBW_MonochromeQueen_Dragon",
+      "BBW_MonochromeQueen_Normal"
+    ],
+    "MoonChild": [
+      "BBW_MoonChild_Fire",
+      "BBW_MoonChild_Water",
+      "BBW_MoonChild_Leaf",
+      "BBW_MoonChild_Electricity",
+      "BBW_MoonChild_Ice",
+      "BBW_MoonChild_Earth",
+      "BBW_MoonChild_Dragon",
+      "BBW_MoonChild_Normal"
+    ],
+    "MoonQueen": [
+      "BBW_MoonQueen_Fire",
+      "BBW_MoonQueen_Water",
+      "BBW_MoonQueen_Leaf",
+      "BBW_MoonQueen_Electricity",
+      "BBW_MoonQueen_Ice",
+      "BBW_MoonQueen_Earth",
+      "BBW_MoonQueen_Dragon",
+      "BBW_MoonQueen_Normal"
+    ],
+    "MopBaby": [
+      "BBW_MopBaby_Fire",
+      "BBW_MopBaby_Water",
+      "BBW_MopBaby_Leaf",
+      "BBW_MopBaby_Electricity",
+      "BBW_MopBaby_Earth",
+      "BBW_MopBaby_Dragon",
+      "BBW_MopBaby_Dark",
+      "BBW_MopBaby_Normal"
+    ],
+    "MopKing": [
+      "BBW_MopKing_Fire",
+      "BBW_MopKing_Water",
+      "BBW_MopKing_Leaf",
+      "BBW_MopKing_Electricity",
+      "BBW_MopKing_Earth",
+      "BBW_MopKing_Dragon",
+      "BBW_MopKing_Dark",
+      "BBW_MopKing_Normal"
+    ],
+    "Mothman": [
+      "BBW_Mothman_Fire",
+      "BBW_Mothman_Water",
+      "BBW_Mothman_Electricity",
+      "BBW_Mothman_Ice",
+      "BBW_Mothman_Earth",
+      "BBW_Mothman_Dragon",
+      "BBW_Mothman_Dark",
+      "BBW_Mothman_Normal"
+    ],
+    "MummyPal": [
+      "BBW_MummyPal_Fire",
+      "BBW_MummyPal_Water",
+      "BBW_MummyPal_Leaf",
+      "BBW_MummyPal_Electricity",
+      "BBW_MummyPal_Ice",
+      "BBW_MummyPal_Earth",
+      "BBW_MummyPal_Dragon",
+      "BBW_MummyPal_Normal"
+    ],
+    "MushroomDragon": [
+      "BBW_MushroomDragon_Fire",
+      "BBW_MushroomDragon_Water",
+      "BBW_MushroomDragon_Electricity",
+      "BBW_MushroomDragon_Ice",
+      "BBW_MushroomDragon_Earth",
+      "BBW_MushroomDragon_Dragon",
+      "BBW_MushroomDragon_Dark",
+      "BBW_MushroomDragon_Normal"
+    ],
+    "MushroomLady": [
+      "BBW_MushroomLady_Fire",
+      "BBW_MushroomLady_Water",
+      "BBW_MushroomLady_Electricity",
+      "BBW_MushroomLady_Ice",
+      "BBW_MushroomLady_Earth",
+      "BBW_MushroomLady_Dragon",
+      "BBW_MushroomLady_Dark",
+      "BBW_MushroomLady_Normal"
+    ],
+    "Mutant": [
+      "BBW_Mutant_Fire",
+      "BBW_Mutant_Water",
+      "BBW_Mutant_Leaf",
+      "BBW_Mutant_Electricity",
+      "BBW_Mutant_Ice",
+      "BBW_Mutant_Earth",
+      "BBW_Mutant_Dragon",
+      "BBW_Mutant_Dark"
+    ],
+    "MysteryMask": [
+      "BBW_MysteryMask_Fire",
+      "BBW_MysteryMask_Water",
+      "BBW_MysteryMask_Leaf",
+      "BBW_MysteryMask_Electricity",
+      "BBW_MysteryMask_Ice",
+      "BBW_MysteryMask_Earth",
+      "BBW_MysteryMask_Dragon",
+      "BBW_MysteryMask_Normal"
+    ],
+    "NaughtyCat": [
+      "BBW_NaughtyCat_Fire",
+      "BBW_NaughtyCat_Water",
+      "BBW_NaughtyCat_Leaf",
+      "BBW_NaughtyCat_Electricity",
+      "BBW_NaughtyCat_Ice",
+      "BBW_NaughtyCat_Earth",
+      "BBW_NaughtyCat_Dragon",
+      "BBW_NaughtyCat_Dark"
+    ],
+    "NegativeKoala": [
+      "BBW_NegativeKoala_Fire",
+      "BBW_NegativeKoala_Water",
+      "BBW_NegativeKoala_Leaf",
+      "BBW_NegativeKoala_Electricity",
+      "BBW_NegativeKoala_Ice",
+      "BBW_NegativeKoala_Earth",
+      "BBW_NegativeKoala_Dragon",
+      "BBW_NegativeKoala_Normal"
+    ],
+    "NegativeOctopus": [
+      "BBW_NegativeOctopus_Fire",
+      "BBW_NegativeOctopus_Water",
+      "BBW_NegativeOctopus_Leaf",
+      "BBW_NegativeOctopus_Electricity",
+      "BBW_NegativeOctopus_Ice",
+      "BBW_NegativeOctopus_Earth",
+      "BBW_NegativeOctopus_Dragon",
+      "BBW_NegativeOctopus_Normal"
+    ],
+    "NightBlueHorse": [
+      "BBW_NightBlueHorse_Fire",
+      "BBW_NightBlueHorse_Water",
+      "BBW_NightBlueHorse_Leaf",
+      "BBW_NightBlueHorse_Electricity",
+      "BBW_NightBlueHorse_Ice",
+      "BBW_NightBlueHorse_Earth",
+      "BBW_NightBlueHorse_Dragon",
+      "BBW_NightBlueHorse_Normal"
+    ],
+    "NightFox": [
+      "BBW_NightFox_Fire",
+      "BBW_NightFox_Water",
+      "BBW_NightFox_Leaf",
+      "BBW_NightFox_Electricity",
+      "BBW_NightFox_Ice",
+      "BBW_NightFox_Earth",
+      "BBW_NightFox_Dragon",
+      "BBW_NightFox_Normal"
+    ],
+    "NightLady": [
+      "BBW_NightLady_Fire",
+      "BBW_NightLady_Water",
+      "BBW_NightLady_Leaf",
+      "BBW_NightLady_Electricity",
+      "BBW_NightLady_Ice",
+      "BBW_NightLady_Earth",
+      "BBW_NightLady_Dragon",
+      "BBW_NightLady_Normal"
+    ],
+    "OctopusGirl": [
+      "BBW_OctopusGirl_Fire",
+      "BBW_OctopusGirl_Leaf",
+      "BBW_OctopusGirl_Electricity",
+      "BBW_OctopusGirl_Ice",
+      "BBW_OctopusGirl_Earth",
+      "BBW_OctopusGirl_Dragon",
+      "BBW_OctopusGirl_Dark",
+      "BBW_OctopusGirl_Normal"
+    ],
+    "OniGhostGirl": [
+      "BBW_OniGhostGirl_Fire",
+      "BBW_OniGhostGirl_Water",
+      "BBW_OniGhostGirl_Leaf",
+      "BBW_OniGhostGirl_Electricity",
+      "BBW_OniGhostGirl_Ice",
+      "BBW_OniGhostGirl_Earth",
+      "BBW_OniGhostGirl_Dragon",
+      "BBW_OniGhostGirl_Normal"
+    ],
+    "PandaGirl": [
+      "BBW_PandaGirl_Fire",
+      "BBW_PandaGirl_Water",
+      "BBW_PandaGirl_Electricity",
+      "BBW_PandaGirl_Ice",
+      "BBW_PandaGirl_Earth",
+      "BBW_PandaGirl_Dragon",
+      "BBW_PandaGirl_Dark",
+      "BBW_PandaGirl_Normal"
+    ],
+    "Penguin": [
+      "BBW_Penguin_Fire",
+      "BBW_Penguin_Leaf",
+      "BBW_Penguin_Electricity",
+      "BBW_Penguin_Ice",
+      "BBW_Penguin_Earth",
+      "BBW_Penguin_Dragon",
+      "BBW_Penguin_Dark",
+      "BBW_Penguin_Normal"
+    ],
+    "PinkCat": [
+      "BBW_PinkCat_Fire",
+      "BBW_PinkCat_Water",
+      "BBW_PinkCat_Leaf",
+      "BBW_PinkCat_Electricity",
+      "BBW_PinkCat_Ice",
+      "BBW_PinkCat_Earth",
+      "BBW_PinkCat_Dragon",
+      "BBW_PinkCat_Dark"
+    ],
+    "PinkLizard": [
+      "BBW_PinkLizard_Fire",
+      "BBW_PinkLizard_Water",
+      "BBW_PinkLizard_Leaf",
+      "BBW_PinkLizard_Electricity",
+      "BBW_PinkLizard_Ice",
+      "BBW_PinkLizard_Earth",
+      "BBW_PinkLizard_Dragon",
+      "BBW_PinkLizard_Normal"
+    ],
+    "PinkRabbit": [
+      "BBW_PinkRabbit_Fire",
+      "BBW_PinkRabbit_Water",
+      "BBW_PinkRabbit_Leaf",
+      "BBW_PinkRabbit_Electricity",
+      "BBW_PinkRabbit_Ice",
+      "BBW_PinkRabbit_Earth",
+      "BBW_PinkRabbit_Dragon",
+      "BBW_PinkRabbit_Dark"
+    ],
+    "PlantSlime": [
+      "BBW_PlantSlime_Fire",
+      "BBW_PlantSlime_Water",
+      "BBW_PlantSlime_Electricity",
+      "BBW_PlantSlime_Ice",
+      "BBW_PlantSlime_Earth",
+      "BBW_PlantSlime_Dragon",
+      "BBW_PlantSlime_Dark",
+      "BBW_PlantSlime_Normal"
+    ],
+    "Plesiosaur": [
+      "BBW_Plesiosaur_Fire",
+      "BBW_Plesiosaur_Water",
+      "BBW_Plesiosaur_Electricity",
+      "BBW_Plesiosaur_Ice",
+      "BBW_Plesiosaur_Earth",
+      "BBW_Plesiosaur_Dragon",
+      "BBW_Plesiosaur_Dark",
+      "BBW_Plesiosaur_Normal"
+    ],
+    "PoseidonOrca": [
+      "BBW_PoseidonOrca_Fire",
+      "BBW_PoseidonOrca_Leaf",
+      "BBW_PoseidonOrca_Electricity",
+      "BBW_PoseidonOrca_Ice",
+      "BBW_PoseidonOrca_Earth",
+      "BBW_PoseidonOrca_Dragon",
+      "BBW_PoseidonOrca_Dark",
+      "BBW_PoseidonOrca_Normal"
+    ],
+    "PurpleSpider": [
+      "BBW_PurpleSpider_Fire",
+      "BBW_PurpleSpider_Water",
+      "BBW_PurpleSpider_Leaf",
+      "BBW_PurpleSpider_Electricity",
+      "BBW_PurpleSpider_Ice",
+      "BBW_PurpleSpider_Earth",
+      "BBW_PurpleSpider_Dragon",
+      "BBW_PurpleSpider_Normal"
+    ],
+    "QueenBee": [
+      "BBW_QueenBee_Fire",
+      "BBW_QueenBee_Water",
+      "BBW_QueenBee_Electricity",
+      "BBW_QueenBee_Ice",
+      "BBW_QueenBee_Earth",
+      "BBW_QueenBee_Dragon",
+      "BBW_QueenBee_Dark",
+      "BBW_QueenBee_Normal"
+    ],
+    "RaijinDaughter": [
+      "BBW_RaijinDaughter_Fire",
+      "BBW_RaijinDaughter_Water",
+      "BBW_RaijinDaughter_Leaf",
+      "BBW_RaijinDaughter_Ice",
+      "BBW_RaijinDaughter_Earth",
+      "BBW_RaijinDaughter_Dragon",
+      "BBW_RaijinDaughter_Dark",
+      "BBW_RaijinDaughter_Normal"
+    ],
+    "RedArmorBird": [
+      "BBW_RedArmorBird_Water",
+      "BBW_RedArmorBird_Leaf",
+      "BBW_RedArmorBird_Electricity",
+      "BBW_RedArmorBird_Ice",
+      "BBW_RedArmorBird_Earth",
+      "BBW_RedArmorBird_Dragon",
+      "BBW_RedArmorBird_Dark",
+      "BBW_RedArmorBird_Normal"
+    ],
+    "RedFlowerBird": [
+      "BBW_RedFlowerBird_Fire",
+      "BBW_RedFlowerBird_Water",
+      "BBW_RedFlowerBird_Electricity",
+      "BBW_RedFlowerBird_Ice",
+      "BBW_RedFlowerBird_Earth",
+      "BBW_RedFlowerBird_Dragon",
+      "BBW_RedFlowerBird_Dark",
+      "BBW_RedFlowerBird_Normal"
+    ],
+    "RobinHood": [
+      "BBW_RobinHood_Fire",
+      "BBW_RobinHood_Water",
+      "BBW_RobinHood_Electricity",
+      "BBW_RobinHood_Ice",
+      "BBW_RobinHood_Earth",
+      "BBW_RobinHood_Dragon",
+      "BBW_RobinHood_Dark",
+      "BBW_RobinHood_Normal"
+    ],
+    "RockBeast": [
+      "BBW_RockBeast_Fire",
+      "BBW_RockBeast_Water",
+      "BBW_RockBeast_Leaf",
+      "BBW_RockBeast_Electricity",
+      "BBW_RockBeast_Ice",
+      "BBW_RockBeast_Dragon",
+      "BBW_RockBeast_Dark",
+      "BBW_RockBeast_Normal"
+    ],
+    "Ronin": [
+      "BBW_Ronin_Water",
+      "BBW_Ronin_Leaf",
+      "BBW_Ronin_Electricity",
+      "BBW_Ronin_Ice",
+      "BBW_Ronin_Earth",
+      "BBW_Ronin_Dragon",
+      "BBW_Ronin_Dark",
+      "BBW_Ronin_Normal"
+    ],
+    "SaintCentaur": [
+      "BBW_SaintCentaur_Fire",
+      "BBW_SaintCentaur_Water",
+      "BBW_SaintCentaur_Leaf",
+      "BBW_SaintCentaur_Electricity",
+      "BBW_SaintCentaur_Ice",
+      "BBW_SaintCentaur_Earth",
+      "BBW_SaintCentaur_Dragon",
+      "BBW_SaintCentaur_Dark"
+    ],
+    "SakuraSaurus": [
+      "BBW_SakuraSaurus_Fire",
+      "BBW_SakuraSaurus_Water",
+      "BBW_SakuraSaurus_Electricity",
+      "BBW_SakuraSaurus_Ice",
+      "BBW_SakuraSaurus_Earth",
+      "BBW_SakuraSaurus_Dragon",
+      "BBW_SakuraSaurus_Dark",
+      "BBW_SakuraSaurus_Normal"
+    ],
+    "SamuraiDog": [
+      "BBW_SamuraiDog_Fire",
+      "BBW_SamuraiDog_Water",
+      "BBW_SamuraiDog_Leaf",
+      "BBW_SamuraiDog_Electricity",
+      "BBW_SamuraiDog_Ice",
+      "BBW_SamuraiDog_Dragon",
+      "BBW_SamuraiDog_Dark",
+      "BBW_SamuraiDog_Normal"
+    ],
+    "ScorpionMan": [
+      "BBW_ScorpionMan_Fire",
+      "BBW_ScorpionMan_Water",
+      "BBW_ScorpionMan_Leaf",
+      "BBW_ScorpionMan_Electricity",
+      "BBW_ScorpionMan_Ice",
+      "BBW_ScorpionMan_Earth",
+      "BBW_ScorpionMan_Dragon",
+      "BBW_ScorpionMan_Normal"
+    ],
+    "Sekhmet": [
+      "BBW_Sekhmet_Fire",
+      "BBW_Sekhmet_Water",
+      "BBW_Sekhmet_Leaf",
+      "BBW_Sekhmet_Electricity",
+      "BBW_Sekhmet_Ice",
+      "BBW_Sekhmet_Dragon",
+      "BBW_Sekhmet_Dark",
+      "BBW_Sekhmet_Normal"
+    ],
+    "Serpent": [
+      "BBW_Serpent_Fire",
+      "BBW_Serpent_Leaf",
+      "BBW_Serpent_Electricity",
+      "BBW_Serpent_Ice",
+      "BBW_Serpent_Earth",
+      "BBW_Serpent_Dragon",
+      "BBW_Serpent_Dark",
+      "BBW_Serpent_Normal"
+    ],
+    "SharkKid": [
+      "BBW_SharkKid_Fire",
+      "BBW_SharkKid_Leaf",
+      "BBW_SharkKid_Electricity",
+      "BBW_SharkKid_Ice",
+      "BBW_SharkKid_Earth",
+      "BBW_SharkKid_Dragon",
+      "BBW_SharkKid_Dark",
+      "BBW_SharkKid_Normal"
+    ],
+    "SheepBall": [
+      "BBW_SheepBall_Fire",
+      "BBW_SheepBall_Water",
+      "BBW_SheepBall_Leaf",
+      "BBW_SheepBall_Electricity",
+      "BBW_SheepBall_Ice",
+      "BBW_SheepBall_Earth",
+      "BBW_SheepBall_Dragon",
+      "BBW_SheepBall_Dark"
+    ],
+    "SifuDog": [
+      "BBW_SifuDog_Fire",
+      "BBW_SifuDog_Water",
+      "BBW_SifuDog_Leaf",
+      "BBW_SifuDog_Electricity",
+      "BBW_SifuDog_Ice",
+      "BBW_SifuDog_Earth",
+      "BBW_SifuDog_Dragon",
+      "BBW_SifuDog_Dark"
+    ],
+    "SkyDragon": [
+      "BBW_SkyDragon_Fire",
+      "BBW_SkyDragon_Water",
+      "BBW_SkyDragon_Leaf",
+      "BBW_SkyDragon_Electricity",
+      "BBW_SkyDragon_Ice",
+      "BBW_SkyDragon_Earth",
+      "BBW_SkyDragon_Dark",
+      "BBW_SkyDragon_Normal"
+    ],
+    "SleeveRabbit": [
+      "BBW_SleeveRabbit_Fire",
+      "BBW_SleeveRabbit_Water",
+      "BBW_SleeveRabbit_Leaf",
+      "BBW_SleeveRabbit_Electricity",
+      "BBW_SleeveRabbit_Ice",
+      "BBW_SleeveRabbit_Earth",
+      "BBW_SleeveRabbit_Dragon",
+      "BBW_SleeveRabbit_Dark"
+    ],
+    "SmallArmadillo": [
+      "BBW_SmallArmadillo_Fire",
+      "BBW_SmallArmadillo_Water",
+      "BBW_SmallArmadillo_Leaf",
+      "BBW_SmallArmadillo_Electricity",
+      "BBW_SmallArmadillo_Ice",
+      "BBW_SmallArmadillo_Dragon",
+      "BBW_SmallArmadillo_Dark",
+      "BBW_SmallArmadillo_Normal"
+    ],
+    "SmallYeti": [
+      "BBW_SmallYeti_Fire",
+      "BBW_SmallYeti_Water",
+      "BBW_SmallYeti_Leaf",
+      "BBW_SmallYeti_Electricity",
+      "BBW_SmallYeti_Earth",
+      "BBW_SmallYeti_Dragon",
+      "BBW_SmallYeti_Dark",
+      "BBW_SmallYeti_Normal"
+    ],
+    "SnakeGirl": [
+      "BBW_SnakeGirl_Fire",
+      "BBW_SnakeGirl_Water",
+      "BBW_SnakeGirl_Leaf",
+      "BBW_SnakeGirl_Electricity",
+      "BBW_SnakeGirl_Ice",
+      "BBW_SnakeGirl_Earth",
+      "BBW_SnakeGirl_Dragon",
+      "BBW_SnakeGirl_Normal"
+    ],
+    "SnowPeafowl": [
+      "BBW_SnowPeafowl_Fire",
+      "BBW_SnowPeafowl_Water",
+      "BBW_SnowPeafowl_Leaf",
+      "BBW_SnowPeafowl_Electricity",
+      "BBW_SnowPeafowl_Earth",
+      "BBW_SnowPeafowl_Dragon",
+      "BBW_SnowPeafowl_Dark",
+      "BBW_SnowPeafowl_Normal"
+    ],
+    "SnowTigerBeastman": [
+      "BBW_SnowTigerBeastman_Fire",
+      "BBW_SnowTigerBeastman_Water",
+      "BBW_SnowTigerBeastman_Leaf",
+      "BBW_SnowTigerBeastman_Electricity",
+      "BBW_SnowTigerBeastman_Earth",
+      "BBW_SnowTigerBeastman_Dragon",
+      "BBW_SnowTigerBeastman_Dark",
+      "BBW_SnowTigerBeastman_Normal"
+    ],
+    "SoldierBee": [
+      "BBW_SoldierBee_Fire",
+      "BBW_SoldierBee_Water",
+      "BBW_SoldierBee_Electricity",
+      "BBW_SoldierBee_Ice",
+      "BBW_SoldierBee_Earth",
+      "BBW_SoldierBee_Dragon",
+      "BBW_SoldierBee_Dark",
+      "BBW_SoldierBee_Normal"
+    ],
+    "StuffedShark": [
+      "BBW_StuffedShark_Fire",
+      "BBW_StuffedShark_Leaf",
+      "BBW_StuffedShark_Electricity",
+      "BBW_StuffedShark_Ice",
+      "BBW_StuffedShark_Earth",
+      "BBW_StuffedShark_Dragon",
+      "BBW_StuffedShark_Dark",
+      "BBW_StuffedShark_Normal"
+    ],
+    "SumoDog": [
+      "BBW_SumoDog_Fire",
+      "BBW_SumoDog_Water",
+      "BBW_SumoDog_Leaf",
+      "BBW_SumoDog_Electricity",
+      "BBW_SumoDog_Ice",
+      "BBW_SumoDog_Dragon",
+      "BBW_SumoDog_Dark",
+      "BBW_SumoDog_Normal"
+    ],
+    "Suzaku": [
+      "BBW_Suzaku_Water",
+      "BBW_Suzaku_Leaf",
+      "BBW_Suzaku_Electricity",
+      "BBW_Suzaku_Ice",
+      "BBW_Suzaku_Earth",
+      "BBW_Suzaku_Dragon",
+      "BBW_Suzaku_Dark",
+      "BBW_Suzaku_Normal"
+    ],
+    "SweetsSheep": [
+      "BBW_SweetsSheep_Fire",
+      "BBW_SweetsSheep_Water",
+      "BBW_SweetsSheep_Leaf",
+      "BBW_SweetsSheep_Electricity",
+      "BBW_SweetsSheep_Ice",
+      "BBW_SweetsSheep_Earth",
+      "BBW_SweetsSheep_Dragon",
+      "BBW_SweetsSheep_Dark"
+    ],
+    "SwordCutlassfish": [
+      "BBW_SwordCutlassfish_Fire",
+      "BBW_SwordCutlassfish_Leaf",
+      "BBW_SwordCutlassfish_Electricity",
+      "BBW_SwordCutlassfish_Ice",
+      "BBW_SwordCutlassfish_Earth",
+      "BBW_SwordCutlassfish_Dragon",
+      "BBW_SwordCutlassfish_Dark",
+      "BBW_SwordCutlassfish_Normal"
+    ],
+    "TentacleTurtle": [
+      "BBW_TentacleTurtle_Fire",
+      "BBW_TentacleTurtle_Leaf",
+      "BBW_TentacleTurtle_Electricity",
+      "BBW_TentacleTurtle_Ice",
+      "BBW_TentacleTurtle_Earth",
+      "BBW_TentacleTurtle_Dragon",
+      "BBW_TentacleTurtle_Dark",
+      "BBW_TentacleTurtle_Normal"
+    ],
+    "ThiefBird": [
+      "BBW_ThiefBird_Fire",
+      "BBW_ThiefBird_Water",
+      "BBW_ThiefBird_Leaf",
+      "BBW_ThiefBird_Electricity",
+      "BBW_ThiefBird_Ice",
+      "BBW_ThiefBird_Earth",
+      "BBW_ThiefBird_Dragon",
+      "BBW_ThiefBird_Normal"
+    ],
+    "ThunderBird": [
+      "BBW_ThunderBird_Fire",
+      "BBW_ThunderBird_Water",
+      "BBW_ThunderBird_Leaf",
+      "BBW_ThunderBird_Ice",
+      "BBW_ThunderBird_Earth",
+      "BBW_ThunderBird_Dragon",
+      "BBW_ThunderBird_Dark",
+      "BBW_ThunderBird_Normal"
+    ],
+    "ThunderDog": [
+      "BBW_ThunderDog_Fire",
+      "BBW_ThunderDog_Water",
+      "BBW_ThunderDog_Leaf",
+      "BBW_ThunderDog_Ice",
+      "BBW_ThunderDog_Earth",
+      "BBW_ThunderDog_Dragon",
+      "BBW_ThunderDog_Dark",
+      "BBW_ThunderDog_Normal"
+    ],
+    "ThunderDragonMan": [
+      "BBW_ThunderDragonMan_Fire",
+      "BBW_ThunderDragonMan_Water",
+      "BBW_ThunderDragonMan_Leaf",
+      "BBW_ThunderDragonMan_Electricity",
+      "BBW_ThunderDragonMan_Ice",
+      "BBW_ThunderDragonMan_Earth",
+      "BBW_ThunderDragonMan_Dark",
+      "BBW_ThunderDragonMan_Normal"
+    ],
+    "ThunderFluffyBird": [
+      "BBW_ThunderFluffyBird_Fire",
+      "BBW_ThunderFluffyBird_Water",
+      "BBW_ThunderFluffyBird_Leaf",
+      "BBW_ThunderFluffyBird_Ice",
+      "BBW_ThunderFluffyBird_Earth",
+      "BBW_ThunderFluffyBird_Dragon",
+      "BBW_ThunderFluffyBird_Dark",
+      "BBW_ThunderFluffyBird_Normal"
+    ],
+    "TropicalOstrich": [
+      "BBW_TropicalOstrich_Fire",
+      "BBW_TropicalOstrich_Water",
+      "BBW_TropicalOstrich_Electricity",
+      "BBW_TropicalOstrich_Ice",
+      "BBW_TropicalOstrich_Earth",
+      "BBW_TropicalOstrich_Dragon",
+      "BBW_TropicalOstrich_Dark",
+      "BBW_TropicalOstrich_Normal"
+    ],
+    "Umihebi": [
+      "BBW_Umihebi_Fire",
+      "BBW_Umihebi_Water",
+      "BBW_Umihebi_Leaf",
+      "BBW_Umihebi_Electricity",
+      "BBW_Umihebi_Ice",
+      "BBW_Umihebi_Earth",
+      "BBW_Umihebi_Dark",
+      "BBW_Umihebi_Normal"
+    ],
+    "VenusFlytrap": [
+      "BBW_VenusFlytrap_Fire",
+      "BBW_VenusFlytrap_Water",
+      "BBW_VenusFlytrap_Electricity",
+      "BBW_VenusFlytrap_Ice",
+      "BBW_VenusFlytrap_Earth",
+      "BBW_VenusFlytrap_Dragon",
+      "BBW_VenusFlytrap_Dark",
+      "BBW_VenusFlytrap_Normal"
+    ],
+    "VioletFairy": [
+      "BBW_VioletFairy_Fire",
+      "BBW_VioletFairy_Water",
+      "BBW_VioletFairy_Electricity",
+      "BBW_VioletFairy_Ice",
+      "BBW_VioletFairy_Earth",
+      "BBW_VioletFairy_Dragon",
+      "BBW_VioletFairy_Dark",
+      "BBW_VioletFairy_Normal"
+    ],
+    "VolcanicMonster": [
+      "BBW_VolcanicMonster_Water",
+      "BBW_VolcanicMonster_Leaf",
+      "BBW_VolcanicMonster_Electricity",
+      "BBW_VolcanicMonster_Ice",
+      "BBW_VolcanicMonster_Earth",
+      "BBW_VolcanicMonster_Dragon",
+      "BBW_VolcanicMonster_Dark",
+      "BBW_VolcanicMonster_Normal"
+    ],
+    "VolcanoDragon": [
+      "BBW_VolcanoDragon_Water",
+      "BBW_VolcanoDragon_Leaf",
+      "BBW_VolcanoDragon_Electricity",
+      "BBW_VolcanoDragon_Ice",
+      "BBW_VolcanoDragon_Earth",
+      "BBW_VolcanoDragon_Dragon",
+      "BBW_VolcanoDragon_Dark",
+      "BBW_VolcanoDragon_Normal"
+    ],
+    "WeaselDragon": [
+      "BBW_WeaselDragon_Fire",
+      "BBW_WeaselDragon_Water",
+      "BBW_WeaselDragon_Leaf",
+      "BBW_WeaselDragon_Electricity",
+      "BBW_WeaselDragon_Earth",
+      "BBW_WeaselDragon_Dragon",
+      "BBW_WeaselDragon_Dark",
+      "BBW_WeaselDragon_Normal"
+    ],
+    "Werewolf": [
+      "BBW_Werewolf_Fire",
+      "BBW_Werewolf_Water",
+      "BBW_Werewolf_Leaf",
+      "BBW_Werewolf_Electricity",
+      "BBW_Werewolf_Ice",
+      "BBW_Werewolf_Earth",
+      "BBW_Werewolf_Dragon",
+      "BBW_Werewolf_Normal"
+    ],
+    "WhiteAlienDragon": [
+      "BBW_WhiteAlienDragon_Fire",
+      "BBW_WhiteAlienDragon_Water",
+      "BBW_WhiteAlienDragon_Leaf",
+      "BBW_WhiteAlienDragon_Electricity",
+      "BBW_WhiteAlienDragon_Ice",
+      "BBW_WhiteAlienDragon_Earth",
+      "BBW_WhiteAlienDragon_Dark",
+      "BBW_WhiteAlienDragon_Normal"
+    ],
+    "WhiteDeer": [
+      "BBW_WhiteDeer_Fire",
+      "BBW_WhiteDeer_Water",
+      "BBW_WhiteDeer_Leaf",
+      "BBW_WhiteDeer_Electricity",
+      "BBW_WhiteDeer_Ice",
+      "BBW_WhiteDeer_Earth",
+      "BBW_WhiteDeer_Dragon",
+      "BBW_WhiteDeer_Dark"
+    ],
+    "WhiteMoth": [
+      "BBW_WhiteMoth_Fire",
+      "BBW_WhiteMoth_Water",
+      "BBW_WhiteMoth_Leaf",
+      "BBW_WhiteMoth_Electricity",
+      "BBW_WhiteMoth_Earth",
+      "BBW_WhiteMoth_Dragon",
+      "BBW_WhiteMoth_Dark",
+      "BBW_WhiteMoth_Normal"
+    ],
+    "WhiteShieldDragon": [
+      "BBW_WhiteShieldDragon_Fire",
+      "BBW_WhiteShieldDragon_Water",
+      "BBW_WhiteShieldDragon_Leaf",
+      "BBW_WhiteShieldDragon_Electricity",
+      "BBW_WhiteShieldDragon_Ice",
+      "BBW_WhiteShieldDragon_Earth",
+      "BBW_WhiteShieldDragon_Dark",
+      "BBW_WhiteShieldDragon_Normal"
+    ],
+    "WhiteTiger": [
+      "BBW_WhiteTiger_Fire",
+      "BBW_WhiteTiger_Water",
+      "BBW_WhiteTiger_Leaf",
+      "BBW_WhiteTiger_Electricity",
+      "BBW_WhiteTiger_Earth",
+      "BBW_WhiteTiger_Dragon",
+      "BBW_WhiteTiger_Dark",
+      "BBW_WhiteTiger_Normal"
+    ],
+    "WindChimes": [
+      "BBW_WindChimes_Fire",
+      "BBW_WindChimes_Water",
+      "BBW_WindChimes_Leaf",
+      "BBW_WindChimes_Electricity",
+      "BBW_WindChimes_Ice",
+      "BBW_WindChimes_Dragon",
+      "BBW_WindChimes_Dark",
+      "BBW_WindChimes_Normal"
+    ],
+    "WingGolem": [
+      "BBW_WingGolem_Fire",
+      "BBW_WingGolem_Water",
+      "BBW_WingGolem_Leaf",
+      "BBW_WingGolem_Electricity",
+      "BBW_WingGolem_Ice",
+      "BBW_WingGolem_Dragon",
+      "BBW_WingGolem_Dark",
+      "BBW_WingGolem_Normal"
+    ],
+    "WizardOwl": [
+      "BBW_WizardOwl_Fire",
+      "BBW_WizardOwl_Water",
+      "BBW_WizardOwl_Leaf",
+      "BBW_WizardOwl_Electricity",
+      "BBW_WizardOwl_Ice",
+      "BBW_WizardOwl_Earth",
+      "BBW_WizardOwl_Dragon",
+      "BBW_WizardOwl_Normal"
+    ],
+    "WoolFox": [
+      "BBW_WoolFox_Fire",
+      "BBW_WoolFox_Water",
+      "BBW_WoolFox_Leaf",
+      "BBW_WoolFox_Electricity",
+      "BBW_WoolFox_Ice",
+      "BBW_WoolFox_Earth",
+      "BBW_WoolFox_Dragon",
+      "BBW_WoolFox_Dark"
+    ],
+    "Yeti": [
+      "BBW_Yeti_Fire",
+      "BBW_Yeti_Water",
+      "BBW_Yeti_Leaf",
+      "BBW_Yeti_Electricity",
+      "BBW_Yeti_Earth",
+      "BBW_Yeti_Dragon",
+      "BBW_Yeti_Dark",
+      "BBW_Yeti_Normal"
+    ]
+  }
+}

@@ -162,7 +162,7 @@ function M.new(folder,log,A)
   local pending=job and job.wait~=nil
   stop(pending and "Stopped; requested piece may still finish" or "Cancelled; already placed pieces remain");return true
  end
- function self.cleanup()job=nil;preview=nil;pin=nil;cache=nil;phase="idle";reason="World changed";lastDone,lastTotal=0,0 end
+ function self.cleanup()job=nil;preview=nil;pin=nil;cache=nil;phase="idle";reason="Choose a blueprint with F6";lastDone,lastTotal=0,0 end
  local function current(full)
   local c=context();if not c then return nil,"Standalone world not verified"end
   local world,mgr=A.addr(c.world),A.addr(c.mgr)

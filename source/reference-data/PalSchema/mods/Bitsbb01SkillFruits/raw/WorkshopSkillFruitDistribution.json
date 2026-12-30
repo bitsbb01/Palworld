@@ -1,0 +1,720 @@
+{
+  "DT_ItemShopCreateData": {
+    "Medal_Shop_1": {
+      "productDataArray": {
+        "Items": [
+          {
+            "StaticItemId": "BBPV_SkillFruit_SelfExplosion",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_StarMine",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_RadiantBarrage",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_PoisonFog",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 50,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_DarkBall",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 50,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_CommetRain",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_ThreeCommet",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_Railbolt",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_ShokeiLaser",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_FlareTwister",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 100,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_WindEdge",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 100,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_RaidCutter",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          },
+          {
+            "StaticItemId": "BBPV_SkillFruit_DoubleIcicleThrow",
+            "ProductType": "EPalItemShopProductType::Normal",
+            "OverridePrice": 250,
+            "ProductNum": 1,
+            "Stock": 0
+          }
+        ]
+      }
+    }
+  },
+  "DT_MapObjectFarmSkillFruitsLottery": {
+    "BBPV_FruitOrchard_DarkBall": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_DarkBall",
+      "Weight": 6
+    },
+    "BBPV_FruitOrchard_PoisonFog": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_PoisonFog",
+      "Weight": 6
+    },
+    "BBPV_FruitOrchard_FlareTwister": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_FlareTwister",
+      "Weight": 3
+    },
+    "BBPV_FruitOrchard_WindEdge": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_WindEdge",
+      "Weight": 3
+    },
+    "BBPV_FruitOrchard_ThreeCommet": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_ThreeCommet",
+      "Weight": 1
+    },
+    "BBPV_FruitOrchard_CommetRain": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_CommetRain",
+      "Weight": 1
+    },
+    "BBPV_FruitOrchard_ShokeiLaser": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_ShokeiLaser",
+      "Weight": 1
+    },
+    "BBPV_FruitOrchard_Railbolt": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_Railbolt",
+      "Weight": 1
+    },
+    "BBPV_FruitOrchard_RaidCutter": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_RaidCutter",
+      "Weight": 1
+    },
+    "BBPV_FruitOrchard_DoubleIcicleThrow": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_DoubleIcicleThrow",
+      "Weight": 1
+    },
+    "BBPV_FruitOrchard_SelfExplosion": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_SelfExplosion",
+      "Weight": 1
+    },
+    "BBPV_FruitOrchard_RadiantBarrage": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_RadiantBarrage",
+      "Weight": 1
+    },
+    "BBPV_FruitOrchard_StarMine": {
+      "LotteryItemType": "EPalFarmSkillFruitsLotteryItemType::OtherItem",
+      "OtherItemId": "BBPV_SkillFruit_StarMine",
+      "Weight": 1
+    }
+  },
+  "DT_ItemLotteryDataTable": {
+    "BBPV_FruitTree_Fruits_Grass_1_DarkBall": {
+      "FieldName": "Fruits_Grass_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_DarkBall",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Grass_1_PoisonFog": {
+      "FieldName": "Fruits_Grass_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_PoisonFog",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Grass_1_FlareTwister": {
+      "FieldName": "Fruits_Grass_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_FlareTwister",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Grass_1_WindEdge": {
+      "FieldName": "Fruits_Grass_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_WindEdge",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Forest_1_DarkBall": {
+      "FieldName": "Fruits_Forest_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_DarkBall",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Forest_1_PoisonFog": {
+      "FieldName": "Fruits_Forest_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_PoisonFog",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Forest_1_FlareTwister": {
+      "FieldName": "Fruits_Forest_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_FlareTwister",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Forest_1_WindEdge": {
+      "FieldName": "Fruits_Forest_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_WindEdge",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Desert_1_FlareTwister": {
+      "FieldName": "Fruits_Desert_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_FlareTwister",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Desert_1_WindEdge": {
+      "FieldName": "Fruits_Desert_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_WindEdge",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Volcano_1_FlareTwister": {
+      "FieldName": "Fruits_Volcano_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_FlareTwister",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Volcano_1_WindEdge": {
+      "FieldName": "Fruits_Volcano_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_WindEdge",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Snow_1_FlareTwister": {
+      "FieldName": "Fruits_Snow_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_FlareTwister",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Snow_1_WindEdge": {
+      "FieldName": "Fruits_Snow_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_WindEdge",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_ThreeCommet": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_ThreeCommet",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_CommetRain": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_CommetRain",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_ShokeiLaser": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_ShokeiLaser",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_Railbolt": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_Railbolt",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_RaidCutter": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_RaidCutter",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_DoubleIcicleThrow": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_DoubleIcicleThrow",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_SelfExplosion": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_SelfExplosion",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_RadiantBarrage": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_RadiantBarrage",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_DarkIsland_1_StarMine": {
+      "FieldName": "Fruits_DarkIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_StarMine",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_ThreeCommet": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_ThreeCommet",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_CommetRain": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_CommetRain",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_ShokeiLaser": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_ShokeiLaser",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_Railbolt": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_Railbolt",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_RaidCutter": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_RaidCutter",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_DoubleIcicleThrow": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_DoubleIcicleThrow",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_SelfExplosion": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_SelfExplosion",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_RadiantBarrage": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_RadiantBarrage",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_Sakurajima_1_StarMine": {
+      "FieldName": "Fruits_Sakurajima_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_StarMine",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_ThreeCommet": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_ThreeCommet",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_CommetRain": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_CommetRain",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_ShokeiLaser": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_ShokeiLaser",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_Railbolt": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_Railbolt",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_RaidCutter": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_RaidCutter",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_DoubleIcicleThrow": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_DoubleIcicleThrow",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_SelfExplosion": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_SelfExplosion",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_RadiantBarrage": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_RadiantBarrage",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_SkyIsland_1_StarMine": {
+      "FieldName": "Fruits_SkyIsland_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_StarMine",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_ThreeCommet": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_ThreeCommet",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_CommetRain": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_CommetRain",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_ShokeiLaser": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_ShokeiLaser",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_Railbolt": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_Railbolt",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_RaidCutter": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_RaidCutter",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_DoubleIcicleThrow": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_DoubleIcicleThrow",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_SelfExplosion": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_SelfExplosion",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_RadiantBarrage": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_RadiantBarrage",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    },
+    "BBPV_FruitTree_Fruits_WorldTree_1_StarMine": {
+      "FieldName": "Fruits_WorldTree_1",
+      "SlotNo": 1,
+      "WeightInSlot": 1.0,
+      "StaticItemId": "BBPV_SkillFruit_StarMine",
+      "MinNum": 1,
+      "MaxNum": 1,
+      "NumUnit": 1,
+      "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+      "BonusExpRate": 1.0
+    }
+  }
+}

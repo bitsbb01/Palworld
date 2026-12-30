@@ -1,0 +1,8 @@
+{
+  "DT_BuildObjectDataTable": {
+    "BaseCampWorkerExtraStation": {
+      "bIsInstallOnlyHubAround": false,
+      "bIsInstallOnlyOnBase": false
+    }
+  }
+}

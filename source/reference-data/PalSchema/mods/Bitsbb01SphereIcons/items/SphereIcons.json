@@ -1,0 +1,32 @@
+{
+  "PalSphere": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Normal"
+  },
+  "PalSphere_Mega": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Mega"
+  },
+  "PalSphere_Giga": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Giga"
+  },
+  "PalSphere_Tera": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Hyper"
+  },
+  "PalSphere_Master": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Ultra"
+  },
+  "PalSphere_Legend": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Legendary"
+  },
+  "PalSphere_Ultimate": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Ultimate"
+  },
+  "PalSphere_Exotic": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Exotic"
+  },
+  "PalSphere_Ancient_1": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Sol"
+  },
+  "PalSphere_Ancient_2": {
+    "IconTexture": "$resource/Bitsbb01SphereIcons/BBW_Sphere_Ancient"
+  }
+}

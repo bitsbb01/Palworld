@@ -1,4 +1,6 @@
-# Blueprint catalogue (v0.7.24)
+# Blueprint catalogue (v0.7.26)
+
+v0.7.26 uses a modal UI-only gallery and explicit Q/E paging, F7 pin/confirm after closing the gallery. Input lock fails closed. No weapon clicks are used for placement; ordinary combat inputs return during world aiming. All 30 previews are included in the new repair patch.
 
 30 original layouts, generated independently from simple modular footprints. Wood, stone and metal choices. Up to 64 pieces per plan. Foundations are queued first; walls, doorways and windows next; flat roofs last. All built-in plans are single-storey.
 
